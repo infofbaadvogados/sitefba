@@ -146,8 +146,7 @@ export async function loginAction(
     await setAdminSessionCookie(email.toLowerCase());
 
     const safeRedirect =
-      nextPath.startsWith("/painel-admin") &&
-      nextPath !== "/painel-admin/login"
+      nextPath.startsWith("/painel-admin/insights")
         ? nextPath
         : "/painel-admin/insights";
     redirect(safeRedirect);
