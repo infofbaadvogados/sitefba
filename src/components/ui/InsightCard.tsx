@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import type { InsightArticle } from "@/data/insights";
+import type { InsightArticle } from "@/types/content";
 
 interface InsightCardProps {
   article: InsightArticle;

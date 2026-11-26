@@ -5,163 +5,29 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowRight, ChevronDown, Menu, Search, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { insightArticles } from "@/data/insights";
-import { practiceAreas } from "@/data/practices";
-import { siteConfig } from "@/data/site";
+import { getAllPractices, searchPractices } from "@/lib/content/practices";
+import { getNavigationConfig } from "@/lib/content/site";
+import type { MegaMenuColumn } from "@/types/content";
 
 type MegaMenuKey = "atuacao" | "insights" | "escritorio" | null;
 
-interface MegaColumn {
-  heading: string;
-  href: string;
-  links: { label: string; href: string; sub?: string }[];
+export interface NavbarInsightItem {
+  slug: string;
+  title: string;
+  category: string;
+  excerpt: string;
+  readTime: string;
 }
 
-const megaMenus: Record<
-  Exclude<MegaMenuKey, null>,
-  { colsClass: string; columns: MegaColumn[] }
-> = {
-  atuacao: {
-    colsClass: "grid-cols-1 md:grid-cols-3",
-    columns: [
-      {
-        heading: "Patrimônio & Sucessão",
-        href: "/atuacao/holding-familiar",
-        links: [
-          {
-            label: "Holding Familiar e Proteção Patrimonial",
-            href: "/atuacao/holding-familiar",
-            sub: "Controladoras, imóveis e reserva de usufruto",
-          },
-          {
-            label: "Planejamento Sucessório e Tributário",
-            href: "/atuacao/planejamento-sucessorio",
-            sub: "ITCMD progressivo, doações e Reforma Tributária",
-          },
-          {
-            label: "Cláusulas Restritivas e Blindagem",
-            href: "/atuacao/holding-familiar#servicos",
-          },
-          {
-            label: "Comparativo: Pessoa Física vs. Holding",
-            href: "/atuacao/holding-familiar#comparativo",
-          },
-        ],
-      },
-      {
-        heading: "Societário & Governança",
-        href: "/atuacao/direito-societario",
-        links: [
-          {
-            label: "Direito Societário e Empresarial",
-            href: "/atuacao/direito-societario",
-            sub: "Contratos sociais, acordos de sócios e quóruns",
-          },
-          {
-            label: "Governança Corporativa e Familiar",
-            href: "/atuacao/governanca-corporativa",
-            sub: "Protocolo familiar, conselhos e profissionalização",
-          },
-          {
-            label: "Contrato Social vs. Acordo de Sócios",
-            href: "/atuacao/direito-societario#comparativo",
-          },
-          {
-            label: "Modelo dos Três Círculos",
-            href: "/atuacao/governanca-corporativa#servicos",
-          },
-        ],
-      },
-      {
-        heading: "Operações & Visão Geral",
-        href: "/atuacao",
-        links: [
-          {
-            label: "Contratos Empresariais, M&A e Reorganizações",
-            href: "/atuacao/contratos-e-operacoes",
-            sub: "Cisões, incorporações, due diligence e SPA",
-          },
-          {
-            label: "Todas as Áreas de Atuação",
-            href: "/atuacao",
-            sub: "Panorama integrado das 5 frentes do escritório",
-          },
-          {
-            label: "Agendar Diagnóstico Jurídico",
-            href: "/contato",
-          },
-        ],
-      },
-    ],
-  },
-  insights: {
-    colsClass: "grid-cols-1 md:grid-cols-2 max-w-4xl",
-    columns: [
-      {
-        heading: "Temas em Foco",
-        href: "/insights",
-        links: insightArticles.map((article) => ({
-          label: article.title,
-          href: `/insights/${article.slug}`,
-          sub: `${article.category} • ${article.readTime}`,
-        })),
-      },
-      {
-        heading: "Navegar por Assunto",
-        href: "/insights",
-        links: [
-          { label: "Todas as Publicações e Notas Técnicas", href: "/insights" },
-          {
-            label: "Holding Familiar e Usufruto",
-            href: "/atuacao/holding-familiar",
-          },
-          {
-            label: "Reforma Tributária e ITCMD",
-            href: "/atuacao/planejamento-sucessorio",
-          },
-          {
-            label: "Governança e Protocolo Familiar",
-            href: "/atuacao/governanca-corporativa",
-          },
-        ],
-      },
-    ],
-  },
-  escritorio: {
-    colsClass: "grid-cols-1 md:grid-cols-2 max-w-4xl",
-    columns: [
-      {
-        heading: "O Escritório",
-        href: "/escritorio",
-        links: [
-          { label: "Quem Somos e Método Consultivo", href: "/escritorio" },
-          { label: "Sócios e Liderança Técnica", href: "/equipe" },
-          { label: "Política de Privacidade (LGPD)", href: "/privacidade" },
-          { label: "Aviso Legal e Sigilo Profissional", href: "/aviso-legal" },
-        ],
-      },
-      {
-        heading: "Sede & Atendimento",
-        href: "/contato",
-        links: [
-          {
-            label: "Sede Avenida Paulista — São Paulo",
-            href: "/contato",
-            sub: "Av. Paulista, 1765, 7º andar, Conj. 72",
-          },
-          {
-            label: "Agendar Reunião Estratégica",
-            href: "/contato",
-            sub: "Presencial ou videoconferência reservada",
-          },
-        ],
-      },
-    ],
-  },
-};
+interface NavbarProps {
+  insights: NavbarInsightItem[];
+}
 
-export function Navbar() {
+export function Navbar({ insights }: NavbarProps) {
   const pathname = usePathname();
+  const navigation = getNavigationConfig();
+  const practiceAreas = getAllPractices();
+
   const [scrolled, setScrolled] = useState(false);
   const [menuState, setMenuState] = useState<{
     path: string;
@@ -183,6 +49,34 @@ export function Navbar() {
   const mobileOpen = mobileState.path === pathname && mobileState.open;
 
   const isOverlayOpen = Boolean(activeMegaMenu || searchOpen || mobileOpen);
+
+  const megaMenus = useMemo<
+    Record<
+      Exclude<MegaMenuKey, null>,
+      { colsClass: string; columns: MegaMenuColumn[] }
+    >
+  >(
+    () => ({
+      atuacao: navigation.megaMenus.atuacao,
+      insights: {
+        colsClass: "grid-cols-1 md:grid-cols-2 max-w-4xl",
+        columns: [
+          {
+            heading: "Temas em Foco",
+            href: "/insights",
+            links: insights.slice(0, 4).map((article) => ({
+              label: article.title,
+              href: `/insights/${article.slug}`,
+              sub: `${article.category} • ${article.readTime}`,
+            })),
+          },
+          navigation.megaMenus.insightsExtraColumn,
+        ],
+      },
+      escritorio: navigation.megaMenus.escritorio,
+    }),
+    [insights, navigation],
+  );
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 36);
@@ -211,33 +105,24 @@ export function Navbar() {
 
   const searchResults = useMemo(() => {
     const normalized = query.trim().toLowerCase();
-    if (!normalized)
+    const practices = searchPractices(query);
+
+    if (!normalized) {
       return {
-        practices: practiceAreas.slice(0, 3),
-        insights: insightArticles.slice(0, 2),
+        practices,
+        insights: insights.slice(0, 2),
       };
+    }
 
-    const practices = practiceAreas.filter(
-      (area) =>
-        area.title.toLowerCase().includes(normalized) ||
-        area.summary.toLowerCase().includes(normalized) ||
-        area.eyebrow.toLowerCase().includes(normalized) ||
-        area.deliverables.some(
-          (d) =>
-            d.title.toLowerCase().includes(normalized) ||
-            d.description.toLowerCase().includes(normalized),
-        ),
-    );
-
-    const insights = insightArticles.filter(
+    const filteredInsights = insights.filter(
       (article) =>
         article.title.toLowerCase().includes(normalized) ||
         article.category.toLowerCase().includes(normalized) ||
         article.excerpt.toLowerCase().includes(normalized),
     );
 
-    return { practices, insights };
-  }, [query]);
+    return { practices, insights: filteredInsights };
+  }, [query, insights]);
 
   function openMega(key: MegaMenuKey) {
     setSearchState({ path: pathname, open: false });
@@ -289,7 +174,7 @@ export function Navbar() {
             />
           </Link>
 
-          {/* Desktop Navigation (Noerr mega-menu dynamics + FBA colors) */}
+          {/* Desktop Navigation */}
           <nav
             className="hidden items-center gap-8 lg:flex"
             aria-label="Navegação principal"
@@ -365,7 +250,7 @@ export function Navbar() {
               ) : null}
             </Link>
 
-            {/* Equipe (Link direto como"Professionals"na Noerr) */}
+            {/* Equipe */}
             <Link
               href="/equipe"
               onMouseEnter={() => openMega(null)}
@@ -425,7 +310,7 @@ export function Navbar() {
             </Link>
           </nav>
 
-          {/* Utility Controls (Search Drawer + CTA + Mobile Menu) */}
+          {/* Utility Controls */}
           <div className="flex items-center gap-3">
             <button
               type="button"
@@ -441,10 +326,10 @@ export function Navbar() {
               aria-label="Buscar no site"
               className={`inline-flex h-11 w-11 items-center justify-center transition-colors ${
                 searchOpen
-                  ? " text-white"
+                  ? "text-white"
                   : useLightBar
                     ? "text-fba-text hover:text-fba-bordo"
-                    : " text-white hover:text-fba-gold"
+                    : "text-white hover:text-fba-gold"
               }`}
             >
               {searchOpen ? (
@@ -489,7 +374,7 @@ export function Navbar() {
           </div>
         </div>
 
-        {/* FULL-WIDTH MEGA-MENU DRAWER (Noerr architectural typography, FBA #240811) */}
+        {/* FULL-WIDTH MEGA-MENU DRAWER */}
         {activeMegaMenu ? (
           <div className="hidden border-t border-white/10 bg-fba-bordo-deep text-white lg:block">
             <div className="container-fba relative py-12">
@@ -548,7 +433,7 @@ export function Navbar() {
           </div>
         ) : null}
 
-        {/* FULL-WIDTH SEARCH DRAWER (Noerr Search Drawer adapted to FBA) */}
+        {/* FULL-WIDTH SEARCH DRAWER */}
         {searchOpen ? (
           <div className="border-t border-white/10 bg-fba-bordo-deep text-white">
             <div className="container-fba py-10">
@@ -658,7 +543,7 @@ export function Navbar() {
               className="container-fba flex flex-col gap-2 py-6"
               aria-label="Navegação mobile"
             >
-              {siteConfig.navLinks.map((item) => (
+              {navigation.navLinks.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}

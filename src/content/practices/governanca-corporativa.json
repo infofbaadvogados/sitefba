@@ -1,0 +1,126 @@
+{
+  "slug": "governanca-corporativa",
+  "chapter": "03",
+  "icon": "shield",
+  "eyebrow": "Coesão Multigeracional",
+  "title": "Governança Corporativa e Familiar",
+  "shortTitle": "Governança Corporativa",
+  "summary": "Implantação de protocolos familiares, conselhos consultivos e regras de profissionalização que harmonizam relações afetivas e performance empresarial.",
+  "heroDescription": "Estruturamos o equilíbrio entre Família, Propriedade e Empresa para transformar empresas familiares em grupos perenes, transparentes e preparados para a transição geracional.",
+  "contextTitle": "Separar propriedade de gestão preserva a família e o negócio",
+  "contextParagraphs": [
+    "A maior causa de perda de valor em empresas familiares na passagem da primeira para a segunda e terceira gerações não é apenas tributária, mas de governança: confusão entre caixa pessoal e empresarial, critérios subjetivos para cargos executivos e falta de fóruns claros de decisão.",
+    "Baseados nas melhores práticas do IBGC e da experiência com grupos familiares consolidados, estruturamos protocolos familiares, conselhos e rituais anuais que garantem transparência, equidade e prestação de contas."
+  ],
+  "highlights": [
+    {
+      "label": "Três Círculos",
+      "value": "Separação",
+      "caption": "Limites claros entre Esfera da Família, Propriedade e Gestão Executiva.",
+      "accent": "bordo"
+    },
+    {
+      "label": "Mérito",
+      "value": "Protocolo",
+      "caption": "Critérios objetivos de formação e experiência para herdeiros na gestão.",
+      "accent": "neutral"
+    },
+    {
+      "label": "Rituais",
+      "value": "Conselhos",
+      "caption": "Assembleias, Conselho de Administração e Conselho de Família estruturados.",
+      "accent": "bronze"
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Protocolo Familiar (Constituição Familiar)",
+      "description": "Carta de valores, regras de ingresso de familiares nas empresas, uso de bens comuns, política de comunicação e preservação do legado."
+    },
+    {
+      "title": "Estruturação de Conselhos",
+      "description": "Regimentos internos para Assembleia de Sócios, Conselho de Administração, Conselho Consultivo e Conselho de Família."
+    },
+    {
+      "title": "Política de Destinação de Lucros e Reservas",
+      "description": "Regras equilibradas entre distribuição previsível de dividendos aos núcleos familiares, reinvestimento operacional e fundo de reserva."
+    },
+    {
+      "title": "Critérios de Profissionalização",
+      "description": "Definição de requisitos acadêmicos, experiência externa prévia e avaliação de desempenho para sucessores e executivos."
+    },
+    {
+      "title": "Calendário Anual de Governança",
+      "description": "Cronograma de rituais: prestação de contas auditadas, revisão orçamentária, fórum familiar e planejamento estratégico."
+    },
+    {
+      "title": "Cláusula Compromissória e Mediação",
+      "description": "Mecanismos confidenciais de resolução de divergências para proteger a reputação do grupo e evitar bloqueios judiciais."
+    }
+  ],
+  "comparison": {
+    "eyebrow": "Órgãos de Decisão",
+    "title": "Arquitetura de Governança: Gestão Informal vs. Governança Estruturada",
+    "leftHeader": "Gestão Informal",
+    "rightHeader": "Governança Estruturada FBA",
+    "rows": [
+      {
+        "criterion": "Decisões Estratégicas",
+        "traditional": "Concentradas em reuniões informais sem registro ou critérios de aprovação.",
+        "structured": "Deliberadas em Conselho e Assembleia com pautas, atas e quóruns claros."
+      },
+      {
+        "criterion": "Ingresso de Herdeiros",
+        "traditional": "Definido por vínculo afetivo, gerando tensões com executivos de mercado.",
+        "structured": "Guiado por Protocolo Familiar com critérios de formação, mérito e avaliação."
+      },
+      {
+        "criterion": "Dividendos e Caixa",
+        "traditional": "Retiradas esporádicas que comprometem o capital de giro ou geram percepção de injustiça.",
+        "structured": "Política formal de dividendos, reservas de liquidez e demonstrações trimestrais."
+      },
+      {
+        "criterion": "Conflitos",
+        "traditional": "Escalam para disputas pessoais e ações judiciais públicas.",
+        "structured": "Tratados em Fórum Familiar, mediação prévia e arbitragem sigilosa."
+      }
+    ]
+  },
+  "methodology": [
+    {
+      "number": "01",
+      "title": "Escuta dos Núcleos Familiares",
+      "description": "Entrevistas individuais e confidenciais com fundadores e sucessores para mapear expectativas e pontos sensíveis."
+    },
+    {
+      "number": "02",
+      "title": "Desenho da Matriz de Órgãos",
+      "description": "Definição de papéis, mandatos, periodicidade e limites de alçada entre sócios, conselho e diretoria."
+    },
+    {
+      "number": "03",
+      "title": "Construção do Protocolo Familiar",
+      "description": "Redação colaborativa e validação jurídica em harmonia com o Contrato Social e o Acordo de Sócios."
+    },
+    {
+      "number": "04",
+      "title": "Implantação dos Rituais",
+      "description": "Acompanhamento das primeiras reuniões de conselho e assembleia para consolidar a cultura de governança."
+    }
+  ],
+  "quote": {
+    "eyebrow": "Fundamento IBGC",
+    "text": "Transparência, equidade, prestação de contas e responsabilidade corporativa são os pilares que mantêm famílias unidas e negócios prósperos.",
+    "attribution": "Governança Corporativa e Familiar — FBA Advogados"
+  },
+  "faqs": [
+    {
+      "question": "O Protocolo Familiar tem validade jurídica?",
+      "answer": "O Protocolo Familiar estabelece diretrizes éticas, culturais e organizacionais. Para garantir plena exigibilidade jurídica, refletimos suas cláusulas patrimoniais e políticas no Contrato Social e no Acordo de Sócios."
+    },
+    {
+      "question": "Empresas de médio porte também se beneficiam de governança?",
+      "answer": "Sim. A governança é proporcional ao porte do grupo: pode começar com um conselho consultivo enxuto, regras claras de dividendos e um protocolo objetivo, evoluindo conforme o crescimento."
+    }
+  ]
+}

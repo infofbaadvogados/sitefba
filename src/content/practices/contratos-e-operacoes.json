@@ -1,0 +1,126 @@
+{
+  "slug": "contratos-e-operacoes",
+  "chapter": "05",
+  "icon": "file-text",
+  "eyebrow": "Operações Estratégicas",
+  "title": "Contratos Empresariais, M&A e Reorganizações",
+  "shortTitle": "Contratos & M&A",
+  "summary": "Condução técnica de fusões, aquisições, cisões, incorporações e contratos empresariais complexos com foco em alocação precisa de riscos e agilidade negocial.",
+  "heroDescription": "Apoiamos empresários, holdings e grupos familiares em operações estratégicas de compra e venda de empresas, reorganizações societárias e negociação de contratos de alto valor.",
+  "contextTitle": "Precisão contratual nas decisões que transformam o negócio",
+  "contextParagraphs": [
+    "Operações de aquisição, venda parcial de participação, cisão de unidades de negócio ou celebração de parcerias comerciais estratégicas exigem uma leitura jurídica que compreenda profundamente o modelo econômico da empresa.",
+    "Nossa equipe conduz cada etapa — da carta de intenções e due diligence ao fechamento (closing) e integração pós-operação — protegendo o patrimônio dos sócios contra contingências ocultas e ambiguidades contratuais."
+  ],
+  "highlights": [
+    {
+      "label": "Transações",
+      "value": "M&A",
+      "caption": "Assessoria completa para vendedores e compradores em operações societárias.",
+      "accent": "bordo"
+    },
+    {
+      "label": "Reorganização",
+      "value": "Grupos",
+      "caption": "Cisões, incorporações e transformações para ganho de eficiência operacional.",
+      "accent": "neutral"
+    },
+    {
+      "label": "Contratos",
+      "value": "Segurança",
+      "caption": "Redação e revisão estratégica com matriz clara de responsabilidades e garantias.",
+      "accent": "bronze"
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Compra e Venda de Participações (M&A)",
+      "description": "Elaboração e negociação de NDA, Memorando de Entendimentos (MoU), Contrato de Compra e Venda de Quotas/Ações (SPA) e garantias."
+    },
+    {
+      "title": "Due Diligence Jurídica",
+      "description": "Auditoria societária, contratual e de contingências para embasar precificação, ajustes de preço e cláusulas de indenização."
+    },
+    {
+      "title": "Reorganizações Societárias",
+      "description": "Condução jurídica de cisões, fusões, incorporações e transformações de tipo societário entre empresas do mesmo grupo."
+    },
+    {
+      "title": "Contratos Comerciais e Imobiliários Corporativos",
+      "description": "Contratos de distribuição, fornecimento estratégico, prestação de serviços complexos, locações built-to-suit e parcerias."
+    },
+    {
+      "title": "Joint Ventures e Parcerias Estratégicas",
+      "description": "Estruturação de veículos societários ou contratuais para novos negócios com governança compartilhada e regras de saída."
+    },
+    {
+      "title": "Gestão Preventiva de Riscos Contratuais",
+      "description": "Revisão de carteira de contratos críticos com foco em garantias, penalidades equilibradas, LGPD e resolução arbitral."
+    }
+  ],
+  "comparison": {
+    "eyebrow": "Gestão de Risco",
+    "title": "Negociação Sem Assessoria Dedicada vs. Condução Técnica FBA",
+    "leftHeader": "Contratos Padronizados",
+    "rightHeader": "Arquitetura Contratual FBA",
+    "rows": [
+      {
+        "criterion": "Contingências Passadas",
+        "traditional": "Passivos ocultos descobertos apenas após o fechamento da operação.",
+        "structured": "Mapeamento prévio via due diligence com mecanismos de retenção e indenização."
+      },
+      {
+        "criterion": "Clareza Negocial",
+        "traditional": "Cláusulas genéricas que geram interpretações divergentes na execução.",
+        "structured": "Obrigações, metas (earn-out) e condições precedentes descritas com rigor técnico."
+      },
+      {
+        "criterion": "Saída e Rescisão",
+        "traditional": "Multas desproporcionais ou lacunas sobre propriedade intelectual e clientes.",
+        "structured": "Regras equilibradas de transição, confidencialidade e não concorrência."
+      },
+      {
+        "criterion": "Resolução de Disputas",
+        "traditional": "Judicialização lenta e pública em caso de inadimplemento.",
+        "structured": "Escalonamento com negociação direta, mediação e arbitragem especializada."
+      }
+    ]
+  },
+  "methodology": [
+    {
+      "number": "01",
+      "title": "Entendimento do Negócio e Estratégia",
+      "description": "Imersão nos objetivos comerciais da operação e definição dos pontos inegociáveis para os sócios."
+    },
+    {
+      "number": "02",
+      "title": "Auditoria e Mapeamento de Riscos",
+      "description": "Levantamento documental e jurídico para quantificar riscos e estruturar proteções contratuais."
+    },
+    {
+      "number": "03",
+      "title": "Negociação e Redação",
+      "description": "Condução objetiva das rodadas de negociação preservando o relacionamento comercial entre as partes."
+    },
+    {
+      "number": "04",
+      "title": "Fechamento e Pós-Operação",
+      "description": "Verificação das condições precedentes, assinatura, registros societários e acompanhamento da transição."
+    }
+  ],
+  "quote": {
+    "eyebrow": "Rigor Operacional",
+    "text": "Em operações societárias, a qualidade da arquitetura jurídica define não apenas o fechamento do negócio, mas a tranquilidade dos anos seguintes.",
+    "attribution": "Contratos e Operações — FBA Advogados"
+  },
+  "faqs": [
+    {
+      "question": "Quando envolver o escritório em uma venda ou aquisição de empresa?",
+      "answer": "O momento ideal é antes da assinatura de qualquer proposta vinculante ou Memorando de Entendimentos (MoU), quando ainda há ampla margem para estruturar preço, garantias e estrutura tributária."
+    },
+    {
+      "question": "O escritório atua em reorganizações internas de grupos familiares?",
+      "answer": "Sim. Cisões e incorporações internas são ferramentas frequentes para separar ramos de atividade, preparar uma unidade para venda ou organizar ativos sob uma holding controladora."
+    }
+  ]
+}

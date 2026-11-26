@@ -2,20 +2,78 @@
 
 import { useState, type FormEvent } from "react";
 import { CheckCircle2, Send } from "lucide-react";
-import { practiceAreas } from "@/data/practices";
-import { siteConfig } from "@/data/site";
+import { TurnstileWidget } from "@/components/security/TurnstileWidget";
+import { getAllPractices } from "@/lib/content/practices";
+import { getSiteConfig } from "@/lib/content/site";
+
+const practiceAreas = getAllPractices();
+const siteConfig = getSiteConfig();
 
 export function ContactForm() {
+  const turnstileEnabled = Boolean(
+    process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY?.trim(),
+  );
+
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [resetSignal, setResetSignal] = useState(0);
+
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
   const [topic, setTopic] = useState(practiceAreas[0]?.title ?? "");
   const [message, setMessage] = useState("");
 
-  function handleSubmit(e: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setSubmitted(true);
+    setErrorMessage(null);
+
+    if (turnstileEnabled && !turnstileToken) {
+      setErrorMessage(
+        "Complete a verificação de segurança (Cloudflare Turnstile) antes de enviar.",
+      );
+      return;
+    }
+
+    setSubmitting(true);
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name,
+          email,
+          phone,
+          topic,
+          message,
+          turnstileToken,
+        }),
+      });
+
+      const data = (await response.json().catch(() => ({}))) as {
+        ok?: boolean;
+        error?: string;
+      };
+
+      if (!response.ok || !data.ok) {
+        setErrorMessage(
+          data.error ?? "Não foi possível validar sua solicitação. Tente novamente.",
+        );
+        setResetSignal((prev) => prev + 1);
+        return;
+      }
+
+      setSubmitted(true);
+    } catch {
+      setErrorMessage(
+        "Erro de conexão ao validar sua solicitação. Tente novamente.",
+      );
+      setResetSignal((prev) => prev + 1);
+    } finally {
+      setSubmitting(false);
+    }
   }
 
   if (submitted) {
@@ -56,7 +114,10 @@ export function ContactForm() {
           </a>
           <button
             type="button"
-            onClick={() => setSubmitted(false)}
+            onClick={() => {
+              setSubmitted(false);
+              setResetSignal((prev) => prev + 1);
+            }}
             className="-[12px] px-4 py-3 text-sm font-medium text-fba-text-muted hover:text-fba-text"
           >
             Editar mensagem
@@ -76,6 +137,15 @@ export function ContactForm() {
         Descreva brevemente o contexto societário ou patrimonial. Nossa equipe
         retornará para agendar uma conversa reservada.
       </p>
+
+      {errorMessage ? (
+        <div
+          role="alert"
+          className="mt-5 border border-red-300 bg-red-50 px-4 py-3 text-sm text-red-900"
+        >
+          {errorMessage}
+        </div>
+      ) : null}
 
       <div className="mt-7 grid gap-5 sm:grid-cols-2">
         <div className="sm:col-span-2">
@@ -180,16 +250,25 @@ export function ContactForm() {
         </div>
       </div>
 
+      <div className="mt-5">
+        <TurnstileWidget
+          action="contact"
+          onTokenChange={setTurnstileToken}
+          resetSignal={resetSignal}
+        />
+      </div>
+
       <p className="mt-4 text-xs leading-relaxed text-fba-text-muted">
         {siteConfig.confidentialityNotice}
       </p>
 
       <button
         type="submit"
-        className="mt-6 inline-flex w-full items-center justify-center gap-2 bg-fba-bordo px-6 py-3.5 text-sm font-bold text-white transition-colors hover:bg-fba-bordo-hover sm:w-auto"
+        disabled={submitting}
+        className="mt-6 inline-flex w-full cursor-pointer items-center justify-center gap-2 bg-fba-bordo px-6 py-3.5 text-sm font-bold text-white transition-colors hover:bg-fba-bordo-hover disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
       >
         <Send className="h-4 w-4" aria-hidden="true" />
-        Solicitar Atendimento Reservado
+        {submitting ? "Validando..." : "Solicitar Atendimento Reservado"}
       </button>
     </form>
   );

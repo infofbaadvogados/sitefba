@@ -1,0 +1,126 @@
+{
+  "slug": "planejamento-sucessorio",
+  "chapter": "04",
+  "icon": "scale",
+  "eyebrow": "Sucessão & Eficiência Fiscal",
+  "title": "Planejamento Sucessório e Tributário",
+  "shortTitle": "Planejamento Sucessório",
+  "summary": "Estratégias lícitas de transmissão patrimonial em vida, mitigação do impacto do ITCMD progressivo e adequação à reforma tributária para preservar a liquidez da família.",
+  "heroDescription": "Unimos Direito de Sucessões, Societário e Tributário para evitar a dilapidação patrimonial em inventários, estruturar liquidez sucessória e adequar a família às novas regras fiscais.",
+  "contextTitle": "Antecipar decisões reduz custos, conflitos e perda de liquidez",
+  "contextParagraphs": [
+    "Em inventários não planejados, a combinação de ITCMD, despesas cartorárias, honorários e eventual venda apressada de imóveis para pagamento de tributos pode consumir parcela expressiva do patrimônio construído ao longo de décadas.",
+    "Com a obrigatoriedade da progressividade do ITCMD introduzida pela Reforma Tributária (EC 132/2023) e novas regras sobre tributação imobiliária e distribuição de lucros, o planejamento sucessório técnico deixou de ser opcional para famílias empresárias."
+  ],
+  "highlights": [
+    {
+      "label": "Reforma Tributária",
+      "value": "ITCMD",
+      "caption": "Análise estadual das alíquotas progressivas e planejamento gradual de doações.",
+      "accent": "bordo"
+    },
+    {
+      "label": "Liquidez",
+      "value": "Proteção",
+      "caption": "Evita venda forçada de ativos imobilizados para quitar custos sucessórios.",
+      "accent": "neutral"
+    },
+    {
+      "label": "Segurança",
+      "value": "Legalidade",
+      "caption": "Elisão fiscal estritamente fundamentada na legislação e jurisprudência atual.",
+      "accent": "bronze"
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Estudo Comparativo de Cenários Sucessórios",
+      "description": "Simulação técnica entre inventário judicial, testamento, doação direta e transmissão estruturada via holding familiar."
+    },
+    {
+      "title": "Planejamento de Doações e Usufruto",
+      "description": "Organização escalonada de transmissões em vida respeitando a legítima, a parte disponível e as faixas estaduais de ITCMD."
+    },
+    {
+      "title": "Testamentos e Diretivas Patrimoniais",
+      "description": "Redação de testamentos públicos ou cerrados alinhados aos instrumentos societários e pactos antenupciais dos herdeiros."
+    },
+    {
+      "title": "Adequação Tributária da Carteira Imobiliária",
+      "description": "Revisão da tributação sobre aluguéis, ganho de capital e impactos da LC 214/2025 sobre estruturas patrimoniais."
+    },
+    {
+      "title": "Planejamento de Distribuição de Lucros",
+      "description": "Adequação societária e financeira da retirada de dividendos conforme as atualizações legislativas federais vigentes."
+    },
+    {
+      "title": "Coordenação com Estruturas Internacionais",
+      "description": "Integração jurídica de bens no Brasil com ativos no exterior em conjunto com assessores financeiros e tributários."
+    }
+  ],
+  "comparison": {
+    "eyebrow": "Impacto Patrimonial",
+    "title": "Inventário Não Planejado vs. Sucessão Planejada",
+    "leftHeader": "Inventário Sem Planejamento",
+    "rightHeader": "Sucessão Planejada FBA",
+    "rows": [
+      {
+        "criterion": "Tempo de Resolução",
+        "traditional": "Processos judiciais podem se estender por anos, travando vendas e decisões empresariais.",
+        "structured": "Transição organizada em vida, com sucessão administrativa imediata."
+      },
+      {
+        "criterion": "Custo e Liquidez",
+        "traditional": "Concentração súbita de tributos e custas, frequentemente exigindo deságio na venda de bens.",
+        "structured": "Previsibilidade tributária, aproveitamento lícito de faixas e reserva de liquidez."
+      },
+      {
+        "criterion": "Vontade dos Fundadores",
+        "traditional": "Partilha rígida e sujeita a disputas sobre avaliação e destinação de cada bem.",
+        "structured": "Destinação equilibrada respeitando a legítima e os interesses de cada herdeiro."
+      },
+      {
+        "criterion": "Privacidade",
+        "traditional": "Inventários judiciais expõem o patrimônio familiar a autos frequentemente acessíveis.",
+        "structured": "Maior discrição por meio de instrumentos societários e acordos privados."
+      }
+    ]
+  },
+  "methodology": [
+    {
+      "number": "01",
+      "title": "Inventário Patrimonial em Vida",
+      "description": "Mapeamento de ativos, titularidades, valores históricos e de mercado, além da árvore sucessória completa."
+    },
+    {
+      "number": "02",
+      "title": "Simulação Tributária e Jurídica",
+      "description": "Cálculo comparativo de cenários considerando legislação estadual do ITCMD e normas federais aplicáveis."
+    },
+    {
+      "number": "03",
+      "title": "Estruturação dos Instrumentos",
+      "description": "Elaboração articulada de escrituras, alterações societárias, cláusulas restritivas e testamentos."
+    },
+    {
+      "number": "04",
+      "title": "Revisão Periódica",
+      "description": "Atualização do planejamento diante de novos investimentos, nascimentos, casamentos ou reformas fiscais."
+    }
+  ],
+  "quote": {
+    "eyebrow": "Visão de Legado",
+    "text": "Planejar a sucessão é um ato de cuidado e responsabilidade com o patrimônio construído e com a harmonia das próximas gerações.",
+    "attribution": "Planejamento Sucessório — FBA Advogados"
+  },
+  "faqs": [
+    {
+      "question": "É possível planejar a sucessão respeitando todos os herdeiros necessários?",
+      "answer": "Sim. Todo planejamento sucessório conduzido pelo escritório observa rigorosamente a legítima (50% destinada aos herdeiros necessários) e utiliza a parte disponível e a organização de ativos de forma plenamente legal."
+    },
+    {
+      "question": "O planejamento sucessório serve apenas para grandes fortunas?",
+      "answer": "Não. Famílias com imóveis, empresas operacionais ou participações relevantes já sofrem forte impacto de custos e conflitos em inventários, beneficiando-se de uma arquitetura proporcional ao seu patrimônio."
+    }
+  ]
+}

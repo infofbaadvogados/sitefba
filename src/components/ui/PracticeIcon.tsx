@@ -1,5 +1,5 @@
-import { Building2, FileText, Landmark, Scale, ShieldCheck } from"lucide-react";
-import type { PracticeIconName } from"@/data/practices";
+import { Building2, FileText, Landmark, Scale, ShieldCheck } from "lucide-react";
+import type { PracticeIconName } from "@/types/content";
 
 interface PracticeIconProps {
  name: PracticeIconName;

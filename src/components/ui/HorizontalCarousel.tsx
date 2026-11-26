@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { useRef } from "react";
-import type { InsightArticle } from "@/data/insights";
+import type { InsightArticle } from "@/types/content";
 
 interface HorizontalCarouselProps {
   eyebrow: string;

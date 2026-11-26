@@ -1,0 +1,126 @@
+{
+  "slug": "direito-societario",
+  "chapter": "02",
+  "icon": "building",
+  "eyebrow": "Estrutura Empresarial",
+  "title": "Direito Societário e Empresarial",
+  "shortTitle": "Direito Societário",
+  "summary": "Assessoria consultiva estratégica para empresas fechadas e grupos familiares em constituição societária, acordos de sócios, entrada de investidores e prevenção de litígios.",
+  "heroDescription": "Construímos bases societárias sólidas para negócios em crescimento ou consolidação, alinhando interesses entre sócios fundadores, executivos e investidores com precisão contratual.",
+  "contextTitle": "Segurança jurídica para crescer sem ruídos societários",
+  "contextParagraphs": [
+    "Grande parte dos conflitos que paralisam empresas saudáveis nasce de contratos sociais genéricos, ausência de regras de saída (valuation e forma de pagamento) ou indefinição sobre limites de alçada dos administradores.",
+    "Nossa atuação societária vai além da rotina registral: desenhamos arquiteturas contratuais que antecipam cenários de sucessão, ingresso de terceiros, distribuição desproporcional de lucros e resolução sigilosa de divergências."
+  ],
+  "highlights": [
+    {
+      "label": "Alinhamento",
+      "value": "Acordos",
+      "caption": "Regras privadas de voto, preferência, tag/drag along e saída programada.",
+      "accent": "bordo"
+    },
+    {
+      "label": "Decisão",
+      "value": "Quóruns",
+      "caption": "Deliberações ordinárias e matérias estratégicas protegidas por quórum qualificado.",
+      "accent": "neutral"
+    },
+    {
+      "label": "Sigilo",
+      "value": "Arbitragem",
+      "caption": "Mediação prévia e cláusula compromissória para evitar exposição judicial.",
+      "accent": "bronze"
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Contratos Sociais e Estatutos sob Medida",
+      "description": "Estruturação de sociedades limitadas e sociedades anônimas de capital fechado com cláusulas adaptadas à realidade operacional."
+    },
+    {
+      "title": "Acordos de Sócios e Acionistas",
+      "description": "Instrumento confidencial para regular bloco de voto, direito de preferência, não concorrência, política de dividendos e apuração de haveres."
+    },
+    {
+      "title": "Entrada e Saída Programada de Sócios",
+      "description": "Fluxos claros de notificação prévia, critérios de avaliação patrimonial (valuation) e parcelamento que preservam o caixa da empresa."
+    },
+    {
+      "title": "Prevenção e Resolução de Conflitos Societários",
+      "description": "Mediação estratégica, renegociação de participações e condução de arbitragens ou litígios societários sensíveis."
+    },
+    {
+      "title": "Assessoria Contínua de Secretariado Societário",
+      "description": "Elaboração de atas de assembleias e reuniões de sócios, livros societários, alterações contratuais e regularização cadastral."
+    },
+    {
+      "title": "Planos de Incentivo e Retenção (Partnership)",
+      "description": "Modelagem de ingresso de executivos-chave por meio de vesting, opções ou cotas sem diluição descontrolada dos fundadores."
+    }
+  ],
+  "comparison": {
+    "eyebrow": "Instrumentos Complementares",
+    "title": "Contrato Social vs. Acordo de Sócios",
+    "leftHeader": "Contrato Social",
+    "rightHeader": "Acordo de Sócios",
+    "rows": [
+      {
+        "criterion": "Publicidade",
+        "traditional": "Registro obrigatório na Junta Comercial, com acesso público a terceiros.",
+        "structured": "Instrumento privado e confidencial, arquivado na sede da sociedade."
+      },
+      {
+        "criterion": "Conteúdo",
+        "traditional": "Capital social, sede, objeto, quotas e regras básicas de administração.",
+        "structured": "Bloco de voto, critérios de valuation, lock-up, saída programada e governança."
+      },
+      {
+        "criterion": "Flexibilidade",
+        "traditional": "Alterações exigem arquivamento formal e atualização cadastral.",
+        "structured": "Atualização ágil conforme os ciclos de maturidade da empresa e dos sócios."
+      },
+      {
+        "criterion": "Força Vinculante",
+        "traditional": "Rege a relação perante terceiros e órgãos públicos.",
+        "structured": "Vincula a sociedade, administradores e herdeiros signatários com execução específica."
+      }
+    ]
+  },
+  "methodology": [
+    {
+      "number": "01",
+      "title": "Auditoria Societária",
+      "description": "Revisão de contratos vigentes, atas, quadro societário atual e mapeamento de vulnerabilidades decisórias."
+    },
+    {
+      "number": "02",
+      "title": "Alinhamento com os Sócios",
+      "description": "Reuniões estruturadas para definir expectativas de crescimento, dividendos, papéis executivos e cenários de saída."
+    },
+    {
+      "number": "03",
+      "title": "Redação Técnica dos Instrumentos",
+      "description": "Elaboração integrada de contrato/estatuto social e acordo de sócios sem contradições interpretativas."
+    },
+    {
+      "number": "04",
+      "title": "Implantação e Registro",
+      "description": "Formalização de assinaturas, arquivamento na Junta Comercial e orientação prática para a diretoria."
+    }
+  ],
+  "quote": {
+    "eyebrow": "Estabilidade Empresarial",
+    "text": "Contratos societários bem estruturados não são feitos para tempos de crise — são desenhados para garantir que a crise nunca paralise a empresa.",
+    "attribution": "Prática Societária — FBA Advogados"
+  },
+  "faqs": [
+    {
+      "question": "Empresas limitadas (Ltda.) podem ter Acordo de Sócios?",
+      "answer": "Sim. Com a aplicação supletiva da Lei das S.A. prevista no contrato social, o Acordo de Sócios em sociedades limitadas possui plena validade jurídica e força vinculante entre sócios e administradores."
+    },
+    {
+      "question": "Qual é o melhor momento para revisar o contrato social?",
+      "answer": "Sempre antes de momentos críticos: crescimento acelerado, entrada de novos sócios ou investidores, ingresso de familiares na operação ou aquisição de ativos relevantes."
+    }
+  ]
+}

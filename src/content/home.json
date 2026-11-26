@@ -1,0 +1,149 @@
+{
+  "heroSlides": [
+    {
+      "eyebrow": "Direito Societário • Holding Familiar • Governança",
+      "title": "Arquitetura jurídica para empresas,",
+      "highlight": "famílias e legados.",
+      "description": "Estruturamos holdings familiares, acordos de sócios e governança corporativa com rigor técnico, discrição e atendimento direto pela liderança na Avenida Paulista.",
+      "ctaLabel": "Explorar Holding Familiar",
+      "ctaHref": "/atuacao/holding-familiar",
+      "secondaryLabel": "Agendar Reunião",
+      "secondaryHref": "/contato",
+      "chapter": "01",
+      "panelTitle": "Arquitetura Patrimonial",
+      "panelItems": [
+        "Doação de cotas com reserva de usufruto vitalício",
+        "Segregação entre patrimônio estratégico e risco operacional",
+        "Adequação legal frente ao ITCMD progressivo (EC 132/2023)"
+      ]
+    },
+    {
+      "eyebrow": "Estrutura Empresarial • Acordos & Conselhos",
+      "title": "Segurança societária para crescer",
+      "highlight": "sem ruídos decisórios.",
+      "description": "Desenhamos contratos sociais, acordos confidenciais de sócios e regras claras de entrada, saída e quóruns qualificados para sociedades fechadas e grupos familiares.",
+      "ctaLabel": "Explorar Direito Societário",
+      "ctaHref": "/atuacao/direito-societario",
+      "secondaryLabel": "Ver Todas as Áreas",
+      "secondaryHref": "/atuacao",
+      "chapter": "02",
+      "panelTitle": "Blindagem Societária",
+      "panelItems": [
+        "Acordo de Sócios privado com critérios claros de valuation",
+        "Regras de voto, preferência e saída programada",
+        "Cláusula compromissória de mediação e arbitragem"
+      ]
+    },
+    {
+      "eyebrow": "Coesão Multigeracional • Reforma Tributária",
+      "title": "Governança que une tradição familiar",
+      "highlight": "e eficiência fiscal.",
+      "description": "Conectamos Protocolo Familiar, Conselhos e Planejamento Sucessório para proteger a liquidez do grupo e preparar a transição entre gerações com previsibilidade.",
+      "ctaLabel": "Explorar Governança",
+      "ctaHref": "/atuacao/governanca-corporativa",
+      "secondaryLabel": "Ler Insights Técnicos",
+      "secondaryHref": "/insights",
+      "chapter": "03",
+      "panelTitle": "Continuidade Geracional",
+      "panelItems": [
+        "Separação prática entre Família, Propriedade e Gestão",
+        "Política formal de dividendos e reservas de liquidez",
+        "Critérios objetivos para herdeiros na administração"
+      ]
+    }
+  ],
+  "strategicThemes": {
+    "eyebrow": "Frentes Centrais",
+    "title": "Temas Estratégicos",
+    "viewAllLabel": "Ver todas as 5 áreas de atuação",
+    "viewAllHref": "/atuacao"
+  },
+  "methodSection": {
+    "eyebrow": "Método Consultivo FBA",
+    "title": "Do diagnóstico à governança contínua",
+    "description": "Estruturamos cada projeto com etapas previsíveis, transparência técnica e condução direta dos sócios — evitando soluções genéricas.",
+    "ctaLabel": "Conhecer o Escritório",
+    "ctaHref": "/escritorio",
+    "rows": [
+      {
+        "tag": "Etapa 01",
+        "eyebrow": "Diagnóstico & Inventário",
+        "title": "Mapeamento patrimonial, societário e familiar em profundidade",
+        "detail": "Levantamento de imóveis, empresas, contratos vigentes e regimes de bens."
+      },
+      {
+        "tag": "Etapa 02",
+        "eyebrow": "Modelagem Jurídica",
+        "title": "Arquitetura societária e simulações tributárias comparativas",
+        "detail": "Definição de holding, classes de cotas, quóruns e cenários de ITCMD."
+      },
+      {
+        "tag": "Etapa 03",
+        "eyebrow": "Instrumentos & Registro",
+        "title": "Contratos sociais, Acordo de Sócios, doações e Protocolo Familiar",
+        "detail": "Redação integrada sem lacunas entre o registro público e o acordo privado."
+      },
+      {
+        "tag": "Etapa 04",
+        "eyebrow": "Governança Contínua",
+        "title": "Implantação de conselhos, calendário de assembleias e acompanhamento",
+        "detail": "Atualização periódica diante de reformas legislativas e novos ciclos da família."
+      }
+    ]
+  },
+  "comparisonSection": {
+    "eyebrow": "Análise Comparativa",
+    "title": "Estrutura Tradicional vs. Patrimônio e Empresas Estruturados",
+    "description": "A diferença prática entre reagir a eventos jurídicos críticos e estruturar o patrimônio e o quadro societário preventivamente.",
+    "traditional": {
+      "eyebrow": "Estrutura Tradicional",
+      "title": "Bens na Pessoa Física e Contratos Genéricos",
+      "items": [
+        {
+          "label": "Sucessão:",
+          "text": "Inventário judicial moroso, oneroso e sujeito a bloqueios de bens e liquidez."
+        },
+        {
+          "label": "Gestão:",
+          "text": "Condomínio indiviso entre herdeiros e contratos sociais sem critérios claros de voto ou saída."
+        },
+        {
+          "label": "Risco:",
+          "text": "Patrimônio familiar exposto diretamente às contingências das operações empresariais."
+        },
+        {
+          "label": "Tributação:",
+          "text": "Exposição plena à tabela progressiva de aluguéis e ao ITCMD sem planejamento."
+        }
+      ]
+    },
+    "structured": {
+      "eyebrow": "Modelo Estruturado FBA",
+      "title": "Holding Familiar e Governança Societária",
+      "items": [
+        {
+          "label": "Sucessão em vida:",
+          "text": "Doação de cotas com reserva de usufruto vitalício preservando o comando integral dos fundadores."
+        },
+        {
+          "label": "Governança clara:",
+          "text": "Acordo de Sócios confidencial, quóruns qualificados e protocolo familiar para decisões seguras."
+        },
+        {
+          "label": "Segregação de riscos:",
+          "text": "Isolamento societário e contábil entre patrimônio estratégico e empresas operacionais."
+        },
+        {
+          "label": "Eficiência fiscal lícita:",
+          "text": "Modelagem atualizada frente à EC 132/2023 e à LC 214/2025."
+        }
+      ]
+    }
+  },
+  "insightsSection": {
+    "eyebrow": "Publicações Técnicas",
+    "title": "Insights & Análises Jurídicas",
+    "viewAllHref": "/insights",
+    "viewAllLabel": "Ver todas as publicações"
+  }
+}

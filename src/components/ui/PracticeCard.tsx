@@ -1,5 +1,5 @@
-import Link from"next/link";
-import type { PracticeArea } from"@/data/practices";
+import Link from "next/link";
+import type { PracticeArea } from "@/types/content";
 
 interface PracticeCardProps {
  area: PracticeArea;

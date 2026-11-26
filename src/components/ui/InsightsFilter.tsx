@@ -1,8 +1,8 @@
 "use client";
 
-import { useState } from"react";
-import type { InsightArticle } from"@/data/insights";
-import { InsightCard } from"@/components/ui/InsightCard";
+import { useState } from "react";
+import type { InsightArticle } from "@/types/content";
+import { InsightCard } from "@/components/ui/InsightCard";
 
 interface InsightsFilterProps {
  articles: InsightArticle[];

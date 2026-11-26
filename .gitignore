@@ -21,6 +21,15 @@ pnpm-debug.log*
 
 # env files
 .env*
+!.env.example
+
+# local sqlite database files
+*.db
+*.db-wal
+*.db-shm
+
+# local zip backups
+/backups/
 
 # vercel
 .vercel

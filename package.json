@@ -6,10 +6,18 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "db:push": "dotenv -e .env.local -- drizzle-kit push",
+    "db:seed": "dotenv -e .env.local -- tsx scripts/seed-insights.ts",
+    "admin:hash": "tsx scripts/hash-password.ts"
   },
   "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "bcryptjs": "^3.0.3",
+    "botid": "^1.5.13",
+    "drizzle-orm": "^0.45.4",
     "framer-motion": "^14.14.0",
+    "jose": "^6.2.18",
     "lucide-react": "^0.511.0",
     "next": "^16.4.6",
     "react": "^19.1.0",
@@ -17,12 +25,16 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.8",
+    "@types/bcryptjs": "^2.4.6",
     "@types/node": "^22.15.29",
     "@types/react": "^19.1.6",
     "@types/react-dom": "^19.1.5",
+    "dotenv-cli": "^11.1.0",
+    "drizzle-kit": "^0.31.11",
     "eslint": "^9.28.0",
     "eslint-config-next": "^16.4.6",
     "tailwindcss": "^4.1.8",
+    "tsx": "^4.23.15",
     "typescript": "^5.8.3"
   }
 }

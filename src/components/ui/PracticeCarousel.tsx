@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useRef } from "react";
-import type { PracticeArea } from "@/data/practices";
+import { getHomeContent } from "@/lib/content/home";
+import type { PracticeArea } from "@/types/content";
 
 interface PracticeCarouselProps {
   areas: PracticeArea[];
@@ -11,6 +12,7 @@ interface PracticeCarouselProps {
 
 export function PracticeCarousel({ areas }: PracticeCarouselProps) {
   const trackRef = useRef<HTMLDivElement>(null);
+  const { strategicThemes } = getHomeContent();
 
   function scrollByCard(direction: -1 | 1) {
     const el = trackRef.current;
@@ -22,18 +24,18 @@ export function PracticeCarousel({ areas }: PracticeCarouselProps) {
     <div>
       <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
         <div>
-          <p className="eyebrow text-fba-gold">Frentes Centrais</p>
+          <p className="eyebrow text-fba-gold">{strategicThemes.eyebrow}</p>
           <h2 className="font-display mt-2 text-[clamp(1.75rem,3vw,2.5rem)] font-bold text-white">
-            Temas Estratégicos
+            {strategicThemes.title}
           </h2>
         </div>
 
         <div className="flex items-center gap-4">
           <Link
-            href="/atuacao"
+            href={strategicThemes.viewAllHref}
             className="link-underline text-sm font-bold text-white hover:text-fba-gold"
           >
-            Ver todas as 5 áreas de atuação
+            {strategicThemes.viewAllLabel}
           </Link>
           <div className="flex items-center gap-2">
             <button

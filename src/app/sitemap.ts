@@ -1,9 +1,15 @@
 import type { MetadataRoute } from "next";
-import { insightArticles } from "@/data/insights";
-import { practiceAreas } from "@/data/practices";
-import { siteConfig } from "@/data/site";
+import { getPublishedInsights } from "@/lib/content/insights";
+import { getAllPractices } from "@/lib/content/practices";
+import { getSiteConfig } from "@/lib/content/site";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export const revalidate = 60;
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const siteConfig = getSiteConfig();
+  const practiceAreas = getAllPractices();
+  const insightArticles = await getPublishedInsights();
+
   const baseUrl = siteConfig.url;
   const now = new Date();
 
@@ -30,12 +36,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   }));
 
-  const insightRoutes: MetadataRoute.Sitemap = insightArticles.map((article) => ({
-    url: `${baseUrl}/insights/${article.slug}`,
-    lastModified: now,
-    changeFrequency: "monthly",
-    priority: 0.8,
-  }));
+  const insightRoutes: MetadataRoute.Sitemap = insightArticles.map(
+    (article) => ({
+      url: `${baseUrl}/insights/${article.slug}`,
+      lastModified: article.updatedAt ? new Date(article.updatedAt) : now,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    }),
+  );
 
   return [...staticRoutes, ...practiceRoutes, ...insightRoutes];
 }

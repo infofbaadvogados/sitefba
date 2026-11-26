@@ -3,11 +3,13 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { FbaWatermark } from "@/components/brand/FbaWatermark";
 import { FadeInOnScroll } from "@/components/ui/FadeInOnScroll";
-import { siteConfig } from "@/data/site";
+import { getCtaPreset, getSiteConfig } from "@/lib/content/site";
+import type { CtaPresetKey } from "@/types/content";
 
 interface CtaSectionProps {
   sectionId?: string;
   sectionTitle?: string;
+  preset?: CtaPresetKey;
   eyebrow?: string;
   accentWord?: string;
   title?: string;
@@ -16,11 +18,22 @@ interface CtaSectionProps {
 
 export function CtaSection({
   sectionId = "cta-institucional",
-  eyebrow = "Atendimento Consultivo",
-  accentWord = "Sempre",
-  title = "estruturado para o futuro.",
-  description = "Agende uma reunião reservada em nossa sede na Avenida Paulista ou por videoconferência para avaliação inicial do cenário societário, patrimonial e sucessório.",
+  preset = "default",
+  eyebrow,
+  accentWord,
+  title,
+  description,
 }: CtaSectionProps) {
+  const siteConfig = getSiteConfig();
+  const base = getCtaPreset(preset);
+
+  const resolvedEyebrow = eyebrow ?? base.eyebrow;
+  const resolvedAccentWord = accentWord ?? base.accentWord;
+  const resolvedTitle = title ?? base.title;
+  const resolvedDescription = description ?? base.description;
+  const primaryButtonLabel =
+    base.primaryButtonLabel ?? "Agendar Reunião Estratégica";
+
   return (
     <section
       id={sectionId}
@@ -36,18 +49,20 @@ export function CtaSection({
             <div className="lg:col-span-8">
               <Image
                 src="/images/fba-logo.png"
-                alt="FBA Advogados"
+                alt={siteConfig.name}
                 width={168}
                 height={44}
                 className="h-9 w-auto brightness-0 invert"
               />
-              <p className="eyebrow mt-8 text-fba-gold">{eyebrow}</p>
+              <p className="eyebrow mt-8 text-fba-gold">{resolvedEyebrow}</p>
               <h2 className="font-display mt-3 text-[clamp(2rem,4vw,3.15rem)] font-bold leading-[1.1] text-white">
-                <span className="block italic text-fba-gold">{accentWord}</span>
-                <span>{title}</span>
+                <span className="block italic text-fba-gold">
+                  {resolvedAccentWord}
+                </span>
+                <span>{resolvedTitle}</span>
               </h2>
               <p className="mt-5 max-w-2xl text-base leading-relaxed text-fba-text-inverse-muted">
-                {description}
+                {resolvedDescription}
               </p>
             </div>
 
@@ -56,7 +71,7 @@ export function CtaSection({
                 href="/contato"
                 className="inline-flex w-full items-center justify-center gap-2 bg-fba-bordo px-7 py-4 text-sm font-bold text-white transition-colors hover:bg-fba-bordo-hover lg:w-auto"
               >
-                Agendar Reunião Estratégica
+                {primaryButtonLabel}
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <a
