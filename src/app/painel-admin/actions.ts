@@ -24,7 +24,6 @@ import {
   slugifyInsight,
 } from "@/lib/content/insights-utils";
 import { isDatabaseConfigured } from "@/lib/db";
-import { verifyVercelBotId } from "@/lib/security/botid";
 import {
   checkPersistentRateLimit,
   clearPersistentRateLimit,
@@ -99,16 +98,7 @@ export async function loginAction(
     const headerList = await headers();
     const ip = getClientIpFromHeaders(headerList);
 
-    // 1. Verificação Vercel BotID (com timeout seguro de 3s)
-    const botVerdict = await verifyVercelBotId();
-    if (botVerdict.isBot) {
-      return {
-        error: "Acesso bloqueado pela proteção anti-bot.",
-        attemptId: Date.now(),
-      };
-    }
-
-    // 2. Rate Limit persistente no Turso (máx. 5 tentativas a cada 15 minutos por IP)
+    // 1. Rate Limit persistente no Turso (máx. 5 tentativas a cada 15 minutos por IP)
     const loginRateKey = `login:${ip}`;
     const rateLimit = await checkPersistentRateLimit({
       key: loginRateKey,
@@ -247,11 +237,6 @@ function normalizeAndValidateInput(
 export async function saveInsightAction(
   payload: SaveInsightPayload,
 ): Promise<ActionResult> {
-  const botVerdict = await verifyVercelBotId();
-  if (botVerdict.isBot) {
-    return { ok: false, error: "Ação bloqueada pela proteção anti-bot." };
-  }
-
   const session = await getAdminSession();
   if (!session) {
     return { ok: false, error: "Sessão expirada. Faça login novamente." };

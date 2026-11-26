@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { AdminBotIdInit } from "@/components/admin/AdminBotIdInit";
 
 export const metadata: Metadata = {
   title: {
@@ -14,10 +13,5 @@ export const metadata: Metadata = {
 };
 
 export default function AdminLayout({ children }: { children: ReactNode }) {
-  return (
-    <div className="min-h-screen bg-fba-bg text-fba-text">
-      <AdminBotIdInit />
-      {children}
-    </div>
-  );
+  return <div className="min-h-screen bg-fba-bg text-fba-text">{children}</div>;
 }
