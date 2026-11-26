@@ -7,6 +7,8 @@ export interface BotCheckOutcome {
   skipped?: boolean;
 }
 
+const BOTID_TIMEOUT_MS = 3000;
+
 export async function verifyVercelBotId(): Promise<BotCheckOutcome> {
   const runningOnVercel = Boolean(
     process.env.VERCEL === "1" || process.env.VERCEL_OIDC_TOKEN,
@@ -22,7 +24,22 @@ export async function verifyVercelBotId(): Promise<BotCheckOutcome> {
   }
 
   try {
-    const verdict = await checkBotId();
+    const verdict = await Promise.race([
+      checkBotId(),
+      new Promise<null>((resolve) =>
+        setTimeout(() => resolve(null), BOTID_TIMEOUT_MS),
+      ),
+    ]);
+
+    if (!verdict) {
+      return {
+        isBot: false,
+        isHuman: true,
+        isVerifiedBot: false,
+        skipped: true,
+      };
+    }
+
     return {
       isBot: Boolean(verdict.isBot),
       isHuman: Boolean(verdict.isHuman),

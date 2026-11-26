@@ -95,71 +95,89 @@ export async function loginAction(
     };
   }
 
-  const headerList = await headers();
-  const ip = getClientIpFromHeaders(headerList);
+  try {
+    const headerList = await headers();
+    const ip = getClientIpFromHeaders(headerList);
 
-  // 1. Verificação Vercel BotID
-  const botVerdict = await verifyVercelBotId();
-  if (botVerdict.isBot) {
+    // 1. Verificação Vercel BotID (com timeout seguro de 3s)
+    const botVerdict = await verifyVercelBotId();
+    if (botVerdict.isBot) {
+      return {
+        error: "Acesso bloqueado pela proteção anti-bot.",
+        attemptId: Date.now(),
+      };
+    }
+
+    // 2. Rate Limit persistente no Turso (máx. 5 tentativas a cada 15 minutos por IP)
+    const loginRateKey = `login:${ip}`;
+    const rateLimit = await checkPersistentRateLimit({
+      key: loginRateKey,
+      limit: 5,
+      windowSeconds: 900,
+    });
+
+    if (!rateLimit.allowed) {
+      const minutes = Math.max(1, Math.ceil(rateLimit.retryAfterSeconds / 60));
+      return {
+        error: `Muitas tentativas de login. Aguarde cerca de ${minutes} minuto(s) antes de tentar novamente.`,
+        attemptId: Date.now(),
+      };
+    }
+
+    // 3. Verificação Cloudflare Turnstile (obrigatória quando TURNSTILE_SECRET_KEY estiver configurada)
+    const turnstileToken = String(
+      formData.get("cf-turnstile-response") ?? "",
+    ).trim();
+    const turnstile = await verifyTurnstileToken(turnstileToken, ip, "login");
+    if (!turnstile.ok) {
+      return {
+        error: turnstile.error ?? "Complete a verificação anti-bot.",
+        attemptId: Date.now(),
+      };
+    }
+
+    const email = String(formData.get("email") ?? "").trim();
+    const password = String(formData.get("password") ?? "");
+    const nextPath = String(formData.get("next") ?? "/painel-admin/insights");
+
+    if (!email || !password) {
+      return {
+        error: "Informe e-mail e senha para acessar o painel.",
+        attemptId: Date.now(),
+      };
+    }
+
+    const valid = await verifyAdminCredentials(email, password);
+    if (!valid) {
+      return { error: "E-mail ou senha inválidos.", attemptId: Date.now() };
+    }
+
+    await clearPersistentRateLimit(loginRateKey);
+    await setAdminSessionCookie(email.toLowerCase());
+
+    const safeRedirect =
+      nextPath.startsWith("/painel-admin") &&
+      nextPath !== "/painel-admin/login"
+        ? nextPath
+        : "/painel-admin/insights";
+    redirect(safeRedirect);
+  } catch (error) {
+    // Re-throw Next.js redirect errors so navigation completes normally
+    if (
+      error &&
+      typeof error === "object" &&
+      "digest" in error &&
+      typeof (error as { digest?: unknown }).digest === "string" &&
+      (error as { digest: string }).digest.startsWith("NEXT_REDIRECT")
+    ) {
+      throw error;
+    }
+    console.error("[painel-admin] Erro inesperado no login:", error);
     return {
-      error: "Acesso bloqueado pela proteção anti-bot.",
+      error: "Erro inesperado ao verificar credenciais. Tente novamente.",
       attemptId: Date.now(),
     };
   }
-
-  // 2. Rate Limit persistente no Turso (máx. 5 tentativas a cada 15 minutos por IP)
-  const loginRateKey = `login:${ip}`;
-  const rateLimit = await checkPersistentRateLimit({
-    key: loginRateKey,
-    limit: 5,
-    windowSeconds: 900,
-  });
-
-  if (!rateLimit.allowed) {
-    const minutes = Math.max(1, Math.ceil(rateLimit.retryAfterSeconds / 60));
-    return {
-      error: `Muitas tentativas de login. Aguarde cerca de ${minutes} minuto(s) antes de tentar novamente.`,
-      attemptId: Date.now(),
-    };
-  }
-
-  // 3. Verificação Cloudflare Turnstile (obrigatória quando TURNSTILE_SECRET_KEY estiver configurada)
-  const turnstileToken = String(
-    formData.get("cf-turnstile-response") ?? "",
-  ).trim();
-  const turnstile = await verifyTurnstileToken(turnstileToken, ip, "login");
-  if (!turnstile.ok) {
-    return {
-      error: turnstile.error ?? "Complete a verificação anti-bot.",
-      attemptId: Date.now(),
-    };
-  }
-
-  const email = String(formData.get("email") ?? "").trim();
-  const password = String(formData.get("password") ?? "");
-  const nextPath = String(formData.get("next") ?? "/painel-admin/insights");
-
-  if (!email || !password) {
-    return {
-      error: "Informe e-mail e senha para acessar o painel.",
-      attemptId: Date.now(),
-    };
-  }
-
-  const valid = await verifyAdminCredentials(email, password);
-  if (!valid) {
-    return { error: "E-mail ou senha inválidos.", attemptId: Date.now() };
-  }
-
-  await clearPersistentRateLimit(loginRateKey);
-  await setAdminSessionCookie(email.toLowerCase());
-
-  const safeRedirect =
-    nextPath.startsWith("/painel-admin") &&
-    nextPath !== "/painel-admin/login"
-      ? nextPath
-      : "/painel-admin/insights";
-  redirect(safeRedirect);
 }
 
 export async function logoutAction(): Promise<void> {
