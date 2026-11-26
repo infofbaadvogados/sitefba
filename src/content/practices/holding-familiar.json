@@ -2,129 +2,140 @@
   "slug": "holding-familiar",
   "chapter": "01",
   "icon": "landmark",
-  "eyebrow": "Arquitetura Patrimonial",
+  "eyebrow": "Patrimônio e sucessão",
   "title": "Holding Familiar e Proteção Patrimonial",
   "shortTitle": "Holding Familiar",
-  "summary": "Estruturação jurídica sob medida para concentrar participações societárias e ativos imobiliários, preservando o comando dos fundadores e a continuidade entre gerações.",
-  "heroDescription": "Desenhamos sociedades controladoras e patrimoniais sob medida para organizar imóveis, empresas operacionais e reservas financeiras com segurança jurídica, segregação de riscos e governança clara.",
-  "contextTitle": "Por que estruturar o patrimônio em vida",
+  "seoTitle": "Holding Familiar: o que é e como funciona",
+  "seoDescription": "Entenda o que é uma holding familiar, como funciona a doação de cotas com usufruto e quando vale a pena. Assessoria jurídica na Av. Paulista, São Paulo.",
+  "summary": "Criamos empresas para reunir os imóveis e as participações da família, organizando a sucessão em vida sem que os pais percam o controle dos bens.",
+  "heroDescription": "Uma holding familiar é uma empresa criada para guardar e administrar os bens de uma família, como imóveis, participações em outras empresas e investimentos. Estruturamos holdings sob medida para organizar a sucessão, separar o patrimônio dos riscos do negócio e definir regras claras de administração.",
+  "contextTitle": "O que é uma holding familiar e por que organizar o patrimônio em vida",
   "contextParagraphs": [
-    "Manter bens relevantes e participações empresariais diretamente na pessoa física expõe o patrimônio familiar à morosidade de inventários judiciais, condomínios indivisos entre herdeiros e riscos operacionais das atividades empresariais.",
-    "A holding familiar atua como um eixo jurídico-societário que segrega o patrimônio estratégico da operação cotidiana, disciplina a sucessão por meio de doação de cotas com reserva de usufruto vitalício e estabelece regras objetivas de administração e liquidez."
+    "Holding familiar é uma empresa, geralmente uma sociedade limitada, que passa a ser a dona dos bens da família. Em vez de cada imóvel ou participação ficar no nome de uma pessoa, tudo fica no nome da holding, e os familiares passam a ser sócios dela, com cotas.",
+    "Quando os bens ficam no nome das pessoas físicas, a família fica sujeita a inventários demorados, a disputas entre herdeiros que viram coproprietários de tudo e aos riscos das empresas operacionais da família.",
+    "Com a holding, os pais podem doar as cotas aos filhos ainda em vida, mantendo o controle e a renda dos bens por meio do usufruto vitalício. As regras de administração, venda e distribuição de lucros ficam definidas por escrito, com antecedência."
   ],
   "highlights": [
     {
-      "label": "Controle Vitalício",
+      "label": "Controle mantido",
       "value": "Usufruto",
-      "caption": "Fundadores preservam comando político e frutos econômicos em vida.",
+      "caption": "Os pais continuam decidindo e recebendo a renda dos bens enquanto viverem.",
       "accent": "bordo"
     },
     {
-      "label": "Proteção Jurídica",
+      "label": "Proteção",
       "value": "Cláusulas",
-      "caption": "Incomunicabilidade, impenhorabilidade e reversão na doação de cotas.",
+      "caption": "Regras que protegem as cotas doadas em caso de divórcio ou dívidas dos herdeiros.",
       "accent": "neutral"
     },
     {
-      "label": "Segregação",
+      "label": "Separação",
       "value": "Patrimônio",
-      "caption": "Isolamento entre ativos imobiliários estratégicos e riscos operacionais.",
+      "caption": "Os bens da família ficam separados dos riscos da empresa operacional.",
       "accent": "bronze"
     }
   ],
   "deliverables": [
     {
-      "title": "Holding Pura, Mista ou Patrimonial",
-      "description": "Definição da tipologia societária mais aderente ao perfil dos ativos: participações em empresas operacionais, imóveis locados ou carteira financeira."
+      "title": "Escolha do tipo de holding",
+      "description": "Definimos o modelo mais adequado ao seu patrimônio: holding que controla empresas, holding que administra imóveis alugados, holding de investimentos ou um modelo misto."
     },
     {
-      "title": "Integralização de Bens e Participações",
-      "description": "Condução societária, registral e tributária da transferência de imóveis e cotas operacionais com análise prévia de ITBI e ganho de capital."
+      "title": "Transferência de bens para a holding",
+      "description": "Cuidamos da passagem dos imóveis e das participações para a holding (integralização), com análise prévia do ITBI (imposto sobre a transmissão de imóveis) e do imposto de renda sobre ganho de capital."
     },
     {
-      "title": "Doação com Reserva de Usufruto",
-      "description": "Transferência planejada da nua-propriedade aos herdeiros preservando direito de voto, gestão e percepção de resultados aos fundadores."
+      "title": "Doação de cotas com reserva de usufruto",
+      "description": "Os pais transferem aos filhos a propriedade das cotas (a chamada nua-propriedade), mas mantêm o direito de votar, administrar e receber os lucros enquanto viverem."
     },
     {
-      "title": "Cláusulas Restritivas de Blindagem",
-      "description": "Redação técnica de incomunicabilidade, impenhorabilidade, inalienabilidade e cláusula de reversão para proteção contra eventos familiares adversos."
+      "title": "Cláusulas de proteção nas doações",
+      "description": "Redigimos as cláusulas de incomunicabilidade (as cotas não entram na partilha em caso de divórcio do herdeiro), impenhorabilidade (não podem ser penhoradas por dívidas pessoais), inalienabilidade (não podem ser vendidas sem regra prévia) e reversão (voltam aos pais se o filho falecer antes deles)."
     },
     {
-      "title": "Engenharia de Classes de Cotas",
-      "description": "Diferenciação entre cotas ordinárias, preferenciais e poderes de veto estratégico para equilibrar direitos econômicos e políticos."
+      "title": "Diferentes tipos de cotas",
+      "description": "Criamos classes de cotas com direitos diferentes, por exemplo, cotas com voto e cotas com preferência nos lucros, para equilibrar quem decide e quem recebe resultados."
     },
     {
-      "title": "Manutenção e Conformidade Societária",
-      "description": "Acompanhamento contínuo de atas, contabilidade segregada e revisões periódicas frente a alterações legislativas e ciclos familiares."
+      "title": "Manutenção e revisão da holding",
+      "description": "Acompanhamos atas, contabilidade separada e revisões periódicas sempre que a lei muda ou a família passa por novos momentos, como casamentos e nascimentos."
     }
   ],
   "comparison": {
-    "eyebrow": "Análise Comparativa",
-    "title": "Bens na Pessoa Física vs. Modelo de Holding Familiar",
-    "leftHeader": "Estrutura Tradicional (PF)",
-    "rightHeader": "Modelo Estruturado (Holding)",
+    "eyebrow": "Comparativo",
+    "title": "Bens na pessoa física vs. bens na holding familiar",
+    "leftHeader": "Bens no nome das pessoas",
+    "rightHeader": "Bens na holding familiar",
     "rows": [
       {
         "criterion": "Sucessão",
-        "traditional": "Inventário judicial ou extrajudicial sujeito a bloqueios, custas elevadas e demora na partilha.",
-        "structured": "Transmissão planejada de cotas em vida com continuidade imediata da administração."
+        "traditional": "Inventário judicial ou em cartório, com custos altos, demora e possível bloqueio de bens.",
+        "structured": "As cotas são transmitidas em vida, de forma planejada, e a administração continua sem interrupção."
       },
       {
-        "criterion": "Gestão de Ativos",
-        "traditional": "Condomínio indiviso entre herdeiros, gerando impasses sobre venda, locação ou reforma.",
-        "structured": "Regras objetivas de administração, quóruns qualificados e mandatos definidos."
+        "criterion": "Administração dos bens",
+        "traditional": "Herdeiros viram coproprietários e precisam concordar para vender, alugar ou reformar.",
+        "structured": "Regras escritas definem quem administra e qual maioria é necessária para cada decisão."
       },
       {
-        "criterion": "Exposição a Riscos",
-        "traditional": "Patrimônio familiar misturado aos riscos trabalhistas, cíveis e fiscais da operação.",
-        "structured": "Segregação societária e contábil entre bens estratégicos e empresas operacionais."
+        "criterion": "Exposição a riscos",
+        "traditional": "Os bens da família se misturam aos riscos trabalhistas, cíveis e fiscais da empresa.",
+        "structured": "Os bens ficam em uma empresa separada, com contabilidade própria."
       },
       {
-        "criterion": "Eficiência Tributária",
-        "traditional": "Rendas de aluguel sujeitas à tabela progressiva de até 27,5% no carnê-leão.",
-        "structured": "Análise de regime corporativo e planejamento legal frente à reforma tributária (LC 214/2025)."
+        "criterion": "Tributação",
+        "traditional": "Aluguéis tributados pela tabela progressiva do imposto de renda, de até 27,5% (carnê-leão).",
+        "structured": "Avaliação do regime tributário da empresa e planejamento legal diante da Reforma Tributária (LC 214/2025)."
       }
     ]
   },
   "methodology": [
     {
       "number": "01",
-      "title": "Diagnóstico Patrimonial e Familiar",
-      "description": "Levantamento completo de imóveis, empresas, passivos, regimes de casamento e objetivos sucessórios da família."
+      "title": "Diagnóstico do patrimônio e da família",
+      "description": "Levantamos imóveis, empresas, dívidas, regimes de casamento e os objetivos da família para a sucessão."
     },
     {
       "number": "02",
-      "title": "Modelagem Jurídica e Tributária",
-      "description": "Desenho do organograma societário, simulação de impactos fiscais (ITBI, ITCMD, IR) e definição de governança."
+      "title": "Planejamento jurídico e tributário",
+      "description": "Desenhamos a estrutura da holding, simulamos os tributos envolvidos (ITBI, ITCMD e imposto de renda) e definimos as regras de governança."
     },
     {
       "number": "03",
-      "title": "Constituição e Integralização",
-      "description": "Elaboração do contrato social, registro na Junta Comercial, integralização de ativos e averbações cartorárias."
+      "title": "Abertura da holding e transferência dos bens",
+      "description": "Redigimos o contrato social, registramos a empresa na Junta Comercial, transferimos os bens e fazemos as averbações nos cartórios."
     },
     {
       "number": "04",
-      "title": "Acordo de Sócios e Sucessão",
-      "description": "Formalização do acordo confidencial, doação de cotas com usufruto e implantação dos rituais de governança."
+      "title": "Acordo de sócios e sucessão",
+      "description": "Formalizamos o acordo entre os sócios, a doação das cotas com usufruto e as reuniões periódicas de governança."
     }
   ],
   "quote": {
-    "eyebrow": "Princípio Patrimonial",
-    "text": "A sucessão não deve ser encarada como um evento isolado, mas como um processo contínuo sustentado por governança e segurança jurídica.",
-    "attribution": "Diretriz de Estruturação Patrimonial — FBA Advogados"
+    "eyebrow": "Nossa visão",
+    "text": "A sucessão não é um acontecimento isolado. É um processo contínuo, que precisa de regras claras e segurança jurídica.",
+    "attribution": "Planejamento Patrimonial — FBA Advogados"
   },
   "faqs": [
     {
-      "question": "Os fundadores perdem o controle dos bens ao constituir uma holding familiar?",
-      "answer": "Não. Por meio da reserva de usufruto vitalício sobre as cotas doadas e de cláusulas específicas de administração e voto, os fundadores mantêm o comando integral das decisões e dos rendimentos enquanto desejarem."
+      "question": "O que é uma holding familiar?",
+      "answer": "É uma empresa criada para ser a dona dos bens de uma família, como imóveis, participações em empresas e investimentos. Os familiares se tornam sócios da holding e as regras de administração, venda e sucessão ficam definidas no contrato social e no acordo de sócios."
+    },
+    {
+      "question": "Os pais perdem o controle dos bens ao criar uma holding familiar?",
+      "answer": "Não. Ao doar as cotas com reserva de usufruto vitalício, os pais continuam votando, administrando e recebendo os lucros enquanto viverem. Os filhos recebem apenas a propriedade das cotas, que só se torna plena após o falecimento dos pais, sem necessidade de inventário dessas cotas."
     },
     {
       "question": "Toda família com imóveis precisa abrir uma holding?",
-      "answer": "Não existe solução padronizada. Realizamos sempre um diagnóstico prévio para comparar o custo de constituição e manutenção frente aos benefícios sucessórios, protetivos e tributários no caso concreto."
+      "answer": "Não. A holding tem custos de abertura e de manutenção, como contabilidade e obrigações fiscais. Por isso, sempre fazemos um diagnóstico para comparar esses custos com os benefícios sucessórios, de proteção e tributários no caso concreto."
     },
     {
-      "question": "A reforma tributária inviabilizou a holding familiar?",
-      "answer": "Não inviabilizou, mas tornou o desenho técnico indispensável. Com a progressividade obrigatória do ITCMD (EC 132/2023) e a transição sobre locação imobiliária (LC 214/2025), a modelagem personalizada é ainda mais relevante."
+      "question": "A holding familiar serve para fugir de dívidas?",
+      "answer": "Não. A holding é uma forma legal de organizar o patrimônio e a sucessão. Transferir bens para escapar de dívidas já existentes pode ser anulado pela Justiça como fraude contra credores. Uma holding bem feita é montada com o patrimônio em situação regular."
+    },
+    {
+      "question": "A Reforma Tributária acabou com as vantagens da holding familiar?",
+      "answer": "Não acabou, mas tornou o planejamento técnico indispensável. A Emenda Constitucional 132/2023 obrigou os estados a cobrar o ITCMD com alíquotas progressivas, e a Lei Complementar 214/2025 mudou a tributação da locação de imóveis. Cada estrutura precisa ser calculada de acordo com essas novas regras."
     }
   ]
 }

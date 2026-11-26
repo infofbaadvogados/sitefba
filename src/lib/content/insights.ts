@@ -36,6 +36,8 @@ function mapRowToPublicArticle(row: InsightRow): InsightArticle {
     author: row.author,
     sections: Array.isArray(row.sections) ? row.sections : [],
     keyTakeaways: Array.isArray(row.keyTakeaways) ? row.keyTakeaways : [],
+    createdAt: row.createdAt,
+    updatedAt: row.updatedAt,
   };
 }
 
@@ -261,13 +263,17 @@ export async function toggleInsightStatusRecord(
   return updated ? mapRowToAdminArticle(updated) : undefined;
 }
 
-export async function seedInsightsIntoDb(): Promise<{
+export async function seedInsightsIntoDb(
+  options: { updateExisting?: boolean } = {},
+): Promise<{
   inserted: number;
+  updated: number;
   skipped: number;
 }> {
   await ensureInsightsTable();
   const db = getDb();
   let inserted = 0;
+  let updated = 0;
   let skipped = 0;
 
   for (const article of seedArticlesData) {
@@ -278,7 +284,26 @@ export async function seedInsightsIntoDb(): Promise<{
       .limit(1);
 
     if (existing.length > 0) {
-      skipped += 1;
+      if (options.updateExisting) {
+        await db
+          .update(insights)
+          .set({
+            category: article.category,
+            practiceSlug: article.practiceSlug,
+            title: article.title,
+            excerpt: article.excerpt,
+            publishedAt: article.publishedAt,
+            readTime: article.readTime,
+            author: article.author,
+            sections: article.sections,
+            keyTakeaways: article.keyTakeaways,
+            updatedAt: new Date().toISOString(),
+          })
+          .where(eq(insights.id, existing[0].id));
+        updated += 1;
+      } else {
+        skipped += 1;
+      }
       continue;
     }
 
@@ -301,5 +326,5 @@ export async function seedInsightsIntoDb(): Promise<{
     inserted += 1;
   }
 
-  return { inserted, skipped };
+  return { inserted, updated, skipped };
 }

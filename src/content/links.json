@@ -3,7 +3,7 @@
     "slug": "ana",
     "name": "Ana Carolina de Freitas Barbosa",
     "role": "Advogada • Sócia-Fundadora",
-    "specialty": "Especialista em Direito Societário, Empresarial e Holdings Familiares",
+    "specialty": "Advogada em Direito Societário, Empresarial e Holding Familiar",
     "image": "/images/ana-carolina.webp",
     "email": "anacarolina@fbaadvogados.com.br",
     "phone": "(11) 96422-3692",
@@ -40,7 +40,7 @@
     "phone": "(11) 96422-3692",
     "links": [
       {
-        "label": "Agendar Reunião Estratégica",
+        "label": "Agendar Reunião",
         "sublabel": "Presencial na Av. Paulista ou videoconferência",
         "href": "/contato",
         "primary": true,
@@ -55,7 +55,7 @@
       },
       {
         "label": "Explorar Áreas de Atuação",
-        "sublabel": "Holdings, Societário, Governança, Sucessório e M&A",
+        "sublabel": "Holding, Societário, Governança, Sucessão e M&A",
         "href": "/atuacao",
         "icon": "landmark"
       }
@@ -77,14 +77,14 @@
         "icon": "landmark"
       },
       {
-        "label": "Insights sobre Reforma Tributária e ITCMD",
-        "sublabel": "Artigos e análises técnicas da equipe",
+        "label": "Artigos sobre Reforma Tributária e ITCMD",
+        "sublabel": "Análises escritas pela equipe",
         "href": "/insights",
         "icon": "file-text"
       },
       {
-        "label": "Solicitar Diagnóstico Reservado",
-        "sublabel": "Fale diretamente com a liderança",
+        "label": "Agendar Conversa Reservada",
+        "sublabel": "Fale diretamente com a sócia",
         "href": "/contato",
         "icon": "calendar"
       }

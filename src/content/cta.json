@@ -1,23 +1,23 @@
 {
   "default": {
-    "eyebrow": "Atendimento Consultivo",
-    "accentWord": "Sempre",
-    "title": "estruturado para o futuro.",
-    "description": "Agende uma reunião reservada em nossa sede na Avenida Paulista ou por videoconferência para avaliação inicial do cenário societário, patrimonial e sucessório.",
-    "primaryButtonLabel": "Agendar Reunião Estratégica"
+    "eyebrow": "Fale com a FBA Advogados",
+    "accentWord": "Planeje hoje",
+    "title": "com segurança para o futuro.",
+    "description": "Agende uma reunião reservada em nossa sede na Avenida Paulista ou por videoconferência. Na primeira conversa, entendemos a situação da sua empresa, do seu patrimônio e da sua família.",
+    "primaryButtonLabel": "Agendar reunião"
   },
   "home": {
-    "eyebrow": "Atendimento Reservado",
-    "accentWord": "Protegendo hoje",
-    "title": "o legado das próximas gerações.",
-    "description": "Converse diretamente com a nossa liderança em São Paulo ou por videoconferência para diagnosticar a melhor arquitetura jurídica para sua empresa e família.",
-    "primaryButtonLabel": "Agendar Reunião Estratégica"
+    "eyebrow": "Atendimento reservado",
+    "accentWord": "Proteger hoje",
+    "title": "o patrimônio das próximas gerações.",
+    "description": "Converse diretamente com a sócia responsável, em São Paulo ou por videoconferência, e descubra qual estrutura jurídica faz sentido para a sua empresa e a sua família.",
+    "primaryButtonLabel": "Agendar reunião"
   },
   "practice": {
-    "eyebrow": "Consulta Especializada",
-    "accentWord": "Estruturação",
-    "title": "com segurança jurídica sob medida.",
-    "description": "Conduzimos reuniões reservadas para analisar o cenário societário, familiar e tributário antes de propor qualquer modelagem.",
-    "primaryButtonLabel": "Agendar Reunião Estratégica"
+    "eyebrow": "Consulta nesta área",
+    "accentWord": "Soluções",
+    "title": "feitas para o seu caso.",
+    "description": "Antes de propor qualquer estrutura, fazemos uma reunião reservada para entender a situação da empresa, da família e os impactos tributários.",
+    "primaryButtonLabel": "Agendar reunião"
   }
 }

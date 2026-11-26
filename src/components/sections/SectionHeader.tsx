@@ -1,42 +1,49 @@
 interface SectionHeaderProps {
- eyebrow: string;
- title: string;
- description?: string;
- theme?:"light"|"dark";
- align?:"left"|"center";
+  id?: string;
+  eyebrow: string;
+  title: string;
+  description?: string;
+  theme?: "light" | "dark";
+  align?: "left" | "center";
 }
 
 export function SectionHeader({
- eyebrow,
- title,
- description,
- theme ="light",
- align ="left",
+  id,
+  eyebrow,
+  title,
+  description,
+  theme = "light",
+  align = "left",
 }: SectionHeaderProps) {
- const isDark = theme ==="dark";
- const alignClasses = align ==="center"?"mx-auto text-center":"";
+  const isDark = theme === "dark";
+  const alignClasses = align === "center" ? "mx-auto text-center" : "";
 
- return (
- <div className={`max-w-3xl ${alignClasses}`}>
- <p className={`eyebrow ${isDark ?"text-fba-gold":"text-fba-bronze"}`}>
- {eyebrow}
- </p>
- <h2
- className={`font-display mt-3 text-[clamp(1.75rem,3vw,2.25rem)] font-bold leading-[1.18] tracking-tight ${
- isDark ?"text-white":"text-fba-text"
- }`}
- >
- {title}
- </h2>
- {description ? (
- <p
- className={`mt-4 text-base leading-relaxed ${
- isDark ?"text-fba-text-inverse-muted":"text-fba-text-muted"
- }`}
- >
- {description}
- </p>
- ) : null}
- </div>
- );
+  return (
+    <div id={id} title={title} className={`max-w-3xl ${alignClasses}`}>
+      <p
+        title={eyebrow}
+        className={`eyebrow ${isDark ? "text-fba-gold" : "text-fba-bronze"}`}
+      >
+        {eyebrow}
+      </p>
+      <h2
+        title={title}
+        className={`font-display mt-3 text-[clamp(1.85rem,3.2vw,2.65rem)] font-normal leading-[1.14] tracking-[-0.02em] ${
+          isDark ? "text-white" : "text-fba-text"
+        }`}
+      >
+        {title}
+      </h2>
+      {description ? (
+        <p
+          title={description}
+          className={`mt-4 text-base leading-relaxed ${
+            isDark ? "text-fba-text-inverse-muted" : "text-fba-text-muted"
+          }`}
+        >
+          {description}
+        </p>
+      ) : null}
+    </div>
+  );
 }

@@ -1,26 +1,35 @@
+import Image from "next/image";
+
 interface FbaWatermarkProps {
- variant?:"light"|"dark";
- className?: string;
+  id?: string;
+  variant?: "light" | "dark";
+  className?: string;
 }
 
 export function FbaWatermark({
- variant ="light",
- className ="",
+  id,
+  variant = "light",
+  className = "",
 }: FbaWatermarkProps) {
- const strokeColor = variant ==="light"?"#F3ECEE":"rgba(255,255,255,0.035)";
- const barFill = variant ==="light"?"#F3ECEE":"rgba(255,255,255,0.035)";
-
- return (
- <svg
- aria-hidden="true"
- viewBox="0 0 520 340"
- fill="none"
- className={`pointer-events-none select-none ${className}`}
- >
- <circle cx="190"cy="170"r="128"stroke={strokeColor} strokeWidth="38"/>
- <circle cx="330"cy="170"r="128"stroke={strokeColor} strokeWidth="38"/>
- <rect x="208"y="152"width="46"height="36"fill={barFill} />
- <rect x="266"y="152"width="46"height="36"fill={barFill} />
- </svg>
- );
+  return (
+    <div
+      id={id}
+      title="Marca d'água decorativa FBA Advogados"
+      aria-hidden="true"
+      className={`pointer-events-none select-none ${className}`}
+    >
+      <Image
+        src="/images/fba-symbol.png"
+        alt=""
+        title="Símbolo decorativo FBA Advogados"
+        width={560}
+        height={415}
+        className={`h-auto w-full object-contain ${
+          variant === "dark"
+            ? "opacity-[0.045] brightness-0 invert"
+            : "opacity-[0.045] grayscale"
+        }`}
+      />
+    </div>
+  );
 }

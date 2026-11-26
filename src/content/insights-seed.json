@@ -4,134 +4,136 @@
     "category": "Planejamento Sucessório",
     "practiceSlug": "planejamento-sucessorio",
     "title": "ITCMD progressivo e Reforma Tributária: o que muda no planejamento sucessório",
-    "excerpt": "Entenda como a obrigatoriedade da progressividade do imposto sobre heranças e doações impacta famílias empresárias e por que o diagnóstico antecipado ganhou urgência.",
+    "excerpt": "A Reforma Tributária obrigou todos os estados a cobrar o imposto sobre herança e doação (ITCMD) com alíquotas progressivas. Veja o que muda para famílias com imóveis e empresas e por que planejar agora.",
     "publishedAt": "Novembro 2026",
     "readTime": "6 min de leitura",
     "author": "Ana Carolina de Freitas Barbosa",
     "status": "published",
     "sections": [
       {
-        "heading": "A obrigatoriedade da progressividade estadual",
+        "heading": "O que é o ITCMD e o que mudou com a Reforma Tributária",
         "paragraphs": [
-          "Com a Emenda Constitucional nº 132/2023, todos os estados brasileiros passaram a adotar alíquotas progressivas para o ITCMD (Imposto sobre Transmissão Causa Mortis e Doação) em função do valor do quinhão ou da doação, aproximando transmissões relevantes do teto constitucional de 8%.",
-          "Para famílias com patrimônios imobiliários e participações empresariais concentrados em estados que historicamente operavam com alíquota fixa mais baixa, o impacto financeiro sobre inventários futuros tornou-se significativamente mais sensível."
+          "O ITCMD (Imposto sobre Transmissão Causa Mortis e Doação) é o imposto estadual cobrado quando alguém recebe bens por herança ou por doação.",
+          "Com a Emenda Constitucional nº 132/2023, todos os estados passaram a ser obrigados a cobrar o ITCMD com alíquotas progressivas: quanto maior o valor recebido por cada herdeiro ou donatário, maior a alíquota. O limite máximo continua sendo de 8%, fixado pelo Senado Federal.",
+          "Para famílias com imóveis e participações em empresas em estados que antes cobravam uma alíquota única e mais baixa, o custo de um inventário futuro pode aumentar de forma relevante."
         ]
       },
       {
-        "heading": "Avaliação de cotas e a importância da liquidez",
+        "heading": "Como as cotas de empresas são avaliadas e por que a liquidez importa",
         "paragraphs": [
-          "Além da elevação potencial de alíquotas, a discussão legislativa sobre a base de cálculo de participações societárias reforça a necessidade de laudos consistentes, contabilidade segregada e planejamento cuidadoso da liquidez sucessória.",
-          "Sem um plano de sucessão estruturado, herdeiros frequentemente se veem obrigados a vender imóveis estratégicos ou participações operacionais com deságio para quitar tributos e despesas do inventário."
+          "Além das alíquotas mais altas, há discussões sobre como calcular o valor das participações em empresas para fins de ITCMD. Por isso, ter laudos de avaliação consistentes, contabilidade organizada e separada e um plano para ter dinheiro disponível na sucessão ficou ainda mais importante.",
+          "Sem planejamento, é comum que os herdeiros precisem vender imóveis ou participações às pressas, e abaixo do valor de mercado, apenas para pagar os impostos e as despesas do inventário."
         ]
       },
       {
-        "heading": "Caminhos jurídicos para agir com segurança",
+        "heading": "Caminhos legais para planejar com segurança",
         "paragraphs": [
-          "O planejamento em vida não busca soluções artificiais, mas sim a organização lícita do patrimônio por meio de holdings, doações graduais com reserva de usufruto vitalício e governança familiar clara.",
-          "Cada cenário deve ser simulado individualmente, avaliando custos de transição, regime de bens dos herdeiros e a necessidade de preservação integral do comando pelos fundadores."
+          "Planejar a sucessão em vida não significa usar soluções artificiais. Significa organizar o patrimônio de forma legal, por exemplo, com uma holding familiar, doações graduais de cotas com reserva de usufruto vitalício e regras claras de governança na família.",
+          "Cada caso deve ser simulado individualmente, considerando os custos de transição, o regime de bens dos herdeiros e o desejo dos pais de manter o controle do patrimônio enquanto viverem."
         ]
       }
     ],
     "keyTakeaways": [
-      "A progressividade do ITCMD eleva o custo de inventários não planejados para patrimônios relevantes.",
-      "A doação gradual de cotas com reserva de usufruto preserva controle político e econômico em vida.",
-      "Contabilidade segregada e diagnóstico prévio evitam surpresas tributárias e falta de liquidez."
+      "Com a EC 132/2023, o ITCMD passou a ter alíquotas progressivas obrigatórias em todos os estados, com teto de 8%.",
+      "A doação gradual de cotas com reserva de usufruto permite antecipar a sucessão sem que os pais percam o controle.",
+      "Contabilidade organizada e um diagnóstico prévio evitam surpresas com impostos e falta de dinheiro no inventário."
     ]
   },
   {
     "slug": "contrato-social-vs-acordo-de-socios-blindagem-empresarial",
     "category": "Direito Societário",
     "practiceSlug": "direito-societario",
-    "title": "Contrato Social vs. Acordo de Sócios: como blindar empresas contra impasses decisórios",
-    "excerpt": "Por que depender apenas do contrato social registrado na Junta Comercial deixa lacunas críticas e como o acordo confidencial protege a continuidade da empresa.",
+    "title": "Contrato social ou acordo de sócios? Entenda a diferença e como evitar impasses na empresa",
+    "excerpt": "O contrato social é público e trata do básico. O acordo de sócios é confidencial e define as regras que evitam brigas e paralisações. Veja por que a empresa precisa dos dois.",
     "publishedAt": "Outubro 2026",
     "readTime": "5 min de leitura",
     "author": "Ana Carolina de Freitas Barbosa",
     "status": "published",
     "sections": [
       {
-        "heading": "Os limites do Contrato Social tradicional",
+        "heading": "O que o contrato social faz e onde ele para",
         "paragraphs": [
-          "O contrato social é um documento público arquivado na Junta Comercial. Por essa razão, ele deve cumprir sua função estrutural — capital, objeto, administração e quóruns essenciais — sem expor estratégias sensíveis da empresa ou detalhes internos da relação entre sócios.",
-          "Na prática, muitas empresas utilizam minutas padronizadas que nada dispõem sobre critérios de valuation em caso de saída, ingresso de herdeiros, bloqueio de votos ou política de reinvestimento."
+          "O contrato social é o documento que cria a empresa e fica registrado na Junta Comercial, onde qualquer pessoa pode consultá-lo. Ele define o capital, a atividade, a administração e as regras básicas de votação, mas não deve expor estratégias ou detalhes da relação entre os sócios.",
+          "Na prática, muitas empresas usam modelos prontos que não dizem nada sobre como calcular o valor das cotas na saída de um sócio, como os herdeiros entram na sociedade, como funciona o voto em conjunto ou quanto do lucro deve ser reinvestido."
         ]
       },
       {
-        "heading": "O papel estratégico do Acordo de Sócios",
+        "heading": "Para que serve o acordo de sócios",
         "paragraphs": [
-          "Arquivado de forma privada na sede da companhia, o Acordo de Sócios disciplina cenários sensíveis com discrição e força vinculante: direito de preferência, regras de venda conjunta (tag along e drag along), quóruns qualificados e prazos de pagamento na retirada de sócio.",
-          "Quando bem alinhado ao contrato social, o acordo evita que uma divergência pessoal ou sucessória paralise a operação ou descapitalize o caixa do negócio."
+          "O acordo de sócios é um contrato privado, guardado na sede da empresa, que regula situações sensíveis com discrição e força obrigatória. Entre os temas mais comuns estão o direito de preferência (quem tem prioridade para comprar as cotas de quem quer vender), as regras de venda conjunta (tag along e drag along), as decisões que exigem maioria qualificada e os prazos de pagamento quando um sócio sai.",
+          "Quando está bem alinhado ao contrato social, o acordo evita que uma divergência pessoal ou uma sucessão paralise a empresa ou esvazie o seu caixa."
         ]
       }
     ],
     "keyTakeaways": [
-      "O Contrato Social é público; o Acordo de Sócios é privado e confidencial.",
-      "Definir critérios de valuation e pagamento parcelado na saída evita descapitalização da empresa.",
-      "Cláusulas de mediação e arbitragem preservam a reputação do negócio em eventuais disputas."
+      "O contrato social é público; o acordo de sócios é privado e confidencial.",
+      "Definir antes como calcular e parcelar o valor das cotas na saída de um sócio protege o caixa da empresa.",
+      "Cláusulas de mediação e arbitragem resolvem conflitos com sigilo e preservam a reputação do negócio."
     ]
   },
   {
     "slug": "modelo-tres-circulos-governanca-empresas-familiares",
     "category": "Governança",
     "practiceSlug": "governanca-corporativa",
-    "title": "O Modelo dos Três Círculos na prática: separando Família, Propriedade e Gestão",
-    "excerpt": "Como grupos familiares consolidados estruturam conselhos e protocolos para preservar o relacionamento afetivo sem comprometer a meritocracia nos negócios.",
+    "title": "Modelo dos Três Círculos: como separar família, propriedade e gestão na empresa familiar",
+    "excerpt": "Entenda o Modelo dos Três Círculos e veja como conselhos e protocolo familiar ajudam a preservar a convivência da família sem prejudicar as decisões da empresa.",
     "publishedAt": "Setembro 2026",
     "readTime": "5 min de leitura",
     "author": "Ana Carolina de Freitas Barbosa",
     "status": "published",
     "sections": [
       {
-        "heading": "Onde nascem os conflitos geracionais",
+        "heading": "Onde nascem os conflitos entre gerações",
         "paragraphs": [
-          "Em empresas familiares de primeira geração, o fundador frequentemente acumula os papéis de patriarca, controlador e diretor executivo. Na transição para a segunda geração, esses papéis se multiplicam entre herdeiros com perfis, formações e expectativas diferentes.",
-          "Sem fronteiras claras, questões afetivas invadem decisões operacionais e divergências empresariais deterioram a harmonia familiar."
+          "Na primeira geração, o fundador costuma ser ao mesmo tempo o chefe da família, o dono e o principal executivo da empresa. Na passagem para a segunda geração, esses papéis se dividem entre herdeiros com perfis, formações e expectativas diferentes.",
+          "Sem limites claros, questões afetivas passam a interferir nas decisões da empresa, e divergências de negócio passam a prejudicar a convivência da família."
         ]
       },
       {
-        "heading": "Estruturando fóruns adequados para cada esfera",
+        "heading": "O que é o Modelo dos Três Círculos e como aplicá-lo",
         "paragraphs": [
-          "O Modelo dos Três Círculos propõe canais distintos: o Conselho de Família cuida de valores, história e coesão; a Assembleia de Sócios e a Holding definem capital, dividendos e proteção patrimonial; e a Diretoria Executiva foca em metas e eficiência operacional.",
-          "A formalização dessas regras no Protocolo Familiar, combinada a critérios objetivos para o ingresso de herdeiros na gestão, fortalece a perenidade do grupo."
+          "O Modelo dos Três Círculos, criado na Universidade Harvard, mostra que a empresa familiar é formada por três grupos que se sobrepõem: a família, os sócios (propriedade) e a gestão. Cada grupo precisa de um espaço próprio de decisão.",
+          "Na prática, o conselho de família cuida de valores, história e união; a assembleia de sócios e a holding cuidam de capital, lucros e proteção do patrimônio; e a diretoria executiva cuida de metas e resultados da operação.",
+          "Escrever essas regras no protocolo familiar e adotar critérios objetivos para o ingresso de herdeiros na gestão aumenta as chances de o grupo durar por várias gerações."
         ]
       }
     ],
     "keyTakeaways": [
-      "Ser herdeiro e sócio não obriga nem garante automaticamente um cargo na diretoria executiva.",
-      "Fóruns separados evitam que conflitos operacionais contaminem a convivência familiar.",
-      "Políticas claras de dividendos e transparência financeira reduzem tensões entre núcleos familiares."
+      "Ser herdeiro e sócio não garante, nem obriga, ter um cargo na diretoria da empresa.",
+      "Espaços de decisão separados evitam que conflitos da empresa contaminem a convivência familiar.",
+      "Uma política clara de distribuição de lucros e transparência financeira reduz tensões entre os ramos da família."
     ]
   },
   {
     "slug": "doacao-cotas-reserva-usufruto-clausulas-restritivas",
     "category": "Holding Familiar",
     "practiceSlug": "holding-familiar",
-    "title": "Doação de cotas com reserva de usufruto e cláusulas restritivas na Holding Familiar",
-    "excerpt": "Entenda os mecanismos jurídicos que permitem antecipar a sucessão patrimonial mantendo o comando vitalício dos fundadores e protegendo as cotas contra riscos externos.",
+    "title": "Doação de cotas com reserva de usufruto na holding familiar: como funciona",
+    "excerpt": "Entenda como os pais podem doar as cotas da holding aos filhos ainda em vida, mantendo o controle e a renda dos bens, e quais cláusulas protegem o patrimônio da família.",
     "publishedAt": "Agosto 2026",
     "readTime": "6 min de leitura",
     "author": "Ana Carolina de Freitas Barbosa",
     "status": "published",
     "sections": [
       {
-        "heading": "Antecipar a sucessão sem perder autonomia",
+        "heading": "Antecipar a sucessão sem perder o controle",
         "paragraphs": [
-          "Uma das principais dúvidas de fundadores ao avaliar uma holding familiar é o receio de perder autonomia sobre o patrimônio construído ao longo da vida. O instituto da doação da nua-propriedade de cotas com reserva de usufruto vitalício resolve exatamente esse dilema.",
-          "Por meio de redação societária precisa, os fundadores preservam os direitos políticos (voto e administração) e econômicos (recebimento de lucros), enquanto a transferência definitiva da propriedade plena ocorre automaticamente no futuro, fora de inventário."
+          "Uma das maiores preocupações de quem pensa em criar uma holding familiar é perder o controle do patrimônio construído ao longo da vida. A doação de cotas com reserva de usufruto vitalício resolve exatamente esse ponto.",
+          "Funciona assim: os pais doam aos filhos a nua-propriedade das cotas, isto é, a propriedade sem o direito de uso. Os pais ficam com o usufruto: continuam votando, administrando a holding e recebendo os lucros. Quando os pais falecem, o usufruto se extingue e os filhos passam a ter a propriedade plena das cotas, sem necessidade de inventário dessas cotas."
         ]
       },
       {
-        "heading": "Cláusulas restritivas que protegem o núcleo familiar",
+        "heading": "Cláusulas que protegem o patrimônio da família",
         "paragraphs": [
-          "A doação pode ser acompanhada de cláusulas de incomunicabilidade (protegendo as cotas em caso de divórcio de herdeiros), impenhorabilidade (resguardando o patrimônio frente a dívidas pessoais futuras), inalienabilidade e reversão.",
-          "A combinação correta desses instrumentos deve ser sempre fundamentada e coordenada com o acordo de sócios para garantir plena eficácia jurídica."
+          "A doação pode incluir cláusulas de proteção: incomunicabilidade (as cotas não entram na partilha em caso de divórcio do filho), impenhorabilidade (as cotas não podem ser penhoradas por dívidas pessoais do filho), inalienabilidade (as cotas não podem ser vendidas livremente) e reversão (as cotas voltam aos pais se o filho falecer antes deles).",
+          "A combinação dessas cláusulas deve ser justificada e alinhada ao acordo de sócios para ter plena validade jurídica."
         ]
       }
     ],
     "keyTakeaways": [
-      "Usufruto vitalício mantém voto, administração e dividendos com os fundadores.",
-      "Incomunicabilidade e impenhorabilidade reforçam a proteção do patrimônio familiar.",
-      "A cláusula de reversão garante o retorno das cotas ao doador em cenário de premoriência."
+      "Com o usufruto vitalício, os pais continuam votando, administrando e recebendo os lucros da holding.",
+      "As cláusulas de incomunicabilidade e impenhorabilidade protegem as cotas em caso de divórcio ou dívidas dos herdeiros.",
+      "A cláusula de reversão faz as cotas voltarem aos pais se o filho falecer antes deles."
     ]
   }
 ]

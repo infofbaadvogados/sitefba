@@ -2,125 +2,136 @@
   "slug": "governanca-corporativa",
   "chapter": "03",
   "icon": "shield",
-  "eyebrow": "Coesão Multigeracional",
+  "eyebrow": "Família e empresa",
   "title": "Governança Corporativa e Familiar",
   "shortTitle": "Governança Corporativa",
-  "summary": "Implantação de protocolos familiares, conselhos consultivos e regras de profissionalização que harmonizam relações afetivas e performance empresarial.",
-  "heroDescription": "Estruturamos o equilíbrio entre Família, Propriedade e Empresa para transformar empresas familiares em grupos perenes, transparentes e preparados para a transição geracional.",
-  "contextTitle": "Separar propriedade de gestão preserva a família e o negócio",
+  "seoTitle": "Governança Familiar e Protocolo Familiar",
+  "seoDescription": "Protocolo familiar, conselho de família e conselho consultivo para empresas familiares. Entenda como a governança protege a família e o negócio.",
+  "summary": "Criamos protocolos familiares, conselhos e regras de profissionalização que equilibram as relações de família e o bom desempenho da empresa.",
+  "heroDescription": "Governança é o conjunto de regras que define quem decide o quê dentro de uma empresa. Em empresas familiares, ela separa o que é assunto da família, dos sócios e da gestão, preparando o negócio para passar de uma geração para outra.",
+  "contextTitle": "Separar família, propriedade e gestão protege a família e o negócio",
   "contextParagraphs": [
-    "A maior causa de perda de valor em empresas familiares na passagem da primeira para a segunda e terceira gerações não é apenas tributária, mas de governança: confusão entre caixa pessoal e empresarial, critérios subjetivos para cargos executivos e falta de fóruns claros de decisão.",
-    "Baseados nas melhores práticas do IBGC e da experiência com grupos familiares consolidados, estruturamos protocolos familiares, conselhos e rituais anuais que garantem transparência, equidade e prestação de contas."
+    "Governança corporativa familiar é a organização das regras de decisão de uma empresa da família: quais assuntos são discutidos pela família, quais são decididos pelos sócios e quais ficam com os executivos.",
+    "Na passagem da primeira para a segunda ou terceira geração, muitas empresas familiares perdem valor não por causa de impostos, mas por falta de governança: mistura entre o dinheiro da família e o da empresa, escolha de herdeiros para cargos sem critérios objetivos e ausência de reuniões formais para decidir.",
+    "Com base nas boas práticas do IBGC (Instituto Brasileiro de Governança Corporativa), estruturamos protocolos familiares, conselhos e reuniões periódicas que garantem transparência, tratamento justo entre os familiares e prestação de contas."
   ],
   "highlights": [
     {
-      "label": "Três Círculos",
+      "label": "Três esferas",
       "value": "Separação",
-      "caption": "Limites claros entre Esfera da Família, Propriedade e Gestão Executiva.",
+      "caption": "Limites claros entre família, sócios e gestão da empresa.",
       "accent": "bordo"
     },
     {
-      "label": "Mérito",
+      "label": "Critérios",
       "value": "Protocolo",
-      "caption": "Critérios objetivos de formação e experiência para herdeiros na gestão.",
+      "caption": "Regras objetivas de formação e experiência para herdeiros que queiram trabalhar na empresa.",
       "accent": "neutral"
     },
     {
-      "label": "Rituais",
+      "label": "Reuniões",
       "value": "Conselhos",
-      "caption": "Assembleias, Conselho de Administração e Conselho de Família estruturados.",
+      "caption": "Assembleia de sócios, conselho de administração e conselho de família funcionando com regularidade.",
       "accent": "bronze"
     }
   ],
   "deliverables": [
     {
-      "title": "Protocolo Familiar (Constituição Familiar)",
-      "description": "Carta de valores, regras de ingresso de familiares nas empresas, uso de bens comuns, política de comunicação e preservação do legado."
+      "title": "Protocolo familiar",
+      "description": "Documento que reúne os valores da família e as regras para o ingresso de familiares na empresa, o uso de bens comuns, a comunicação e a preservação do legado. Também é chamado de constituição familiar."
     },
     {
-      "title": "Estruturação de Conselhos",
-      "description": "Regimentos internos para Assembleia de Sócios, Conselho de Administração, Conselho Consultivo e Conselho de Família."
+      "title": "Criação de conselhos",
+      "description": "Regimentos internos para a assembleia de sócios, o conselho de administração, o conselho consultivo e o conselho de família."
     },
     {
-      "title": "Política de Destinação de Lucros e Reservas",
-      "description": "Regras equilibradas entre distribuição previsível de dividendos aos núcleos familiares, reinvestimento operacional e fundo de reserva."
+      "title": "Política de distribuição de lucros",
+      "description": "Regras equilibradas entre o pagamento previsível de lucros às famílias, o reinvestimento na empresa e a formação de reservas de caixa."
     },
     {
-      "title": "Critérios de Profissionalização",
-      "description": "Definição de requisitos acadêmicos, experiência externa prévia e avaliação de desempenho para sucessores e executivos."
+      "title": "Critérios para herdeiros e executivos",
+      "description": "Definição de formação mínima, experiência fora da empresa e avaliação de desempenho para sucessores e executivos."
     },
     {
-      "title": "Calendário Anual de Governança",
-      "description": "Cronograma de rituais: prestação de contas auditadas, revisão orçamentária, fórum familiar e planejamento estratégico."
+      "title": "Calendário anual de governança",
+      "description": "Agenda das principais reuniões do ano: prestação de contas, revisão do orçamento, encontro da família e planejamento estratégico."
     },
     {
-      "title": "Cláusula Compromissória e Mediação",
-      "description": "Mecanismos confidenciais de resolução de divergências para proteger a reputação do grupo e evitar bloqueios judiciais."
+      "title": "Mediação e arbitragem",
+      "description": "Formas confidenciais de resolver divergências, que protegem a reputação do grupo e evitam o bloqueio da empresa por processos judiciais."
     }
   ],
   "comparison": {
-    "eyebrow": "Órgãos de Decisão",
-    "title": "Arquitetura de Governança: Gestão Informal vs. Governança Estruturada",
-    "leftHeader": "Gestão Informal",
-    "rightHeader": "Governança Estruturada FBA",
+    "eyebrow": "Comparativo",
+    "title": "Gestão informal vs. governança estruturada",
+    "leftHeader": "Gestão informal",
+    "rightHeader": "Governança estruturada",
     "rows": [
       {
-        "criterion": "Decisões Estratégicas",
-        "traditional": "Concentradas em reuniões informais sem registro ou critérios de aprovação.",
-        "structured": "Deliberadas em Conselho e Assembleia com pautas, atas e quóruns claros."
+        "criterion": "Decisões importantes",
+        "traditional": "Tomadas em conversas informais, sem registro e sem regra de aprovação.",
+        "structured": "Discutidas em conselho e assembleia, com pauta, ata e maioria definida."
       },
       {
-        "criterion": "Ingresso de Herdeiros",
-        "traditional": "Definido por vínculo afetivo, gerando tensões com executivos de mercado.",
-        "structured": "Guiado por Protocolo Familiar com critérios de formação, mérito e avaliação."
+        "criterion": "Herdeiros na empresa",
+        "traditional": "Escolhidos pelo vínculo familiar, o que gera atritos com executivos de mercado.",
+        "structured": "Ingresso guiado pelo protocolo familiar, com critérios de formação, mérito e avaliação."
       },
       {
-        "criterion": "Dividendos e Caixa",
-        "traditional": "Retiradas esporádicas que comprometem o capital de giro ou geram percepção de injustiça.",
-        "structured": "Política formal de dividendos, reservas de liquidez e demonstrações trimestrais."
+        "criterion": "Lucros e caixa",
+        "traditional": "Retiradas sem regra, que prejudicam o capital de giro ou parecem injustas aos demais.",
+        "structured": "Política escrita de distribuição de lucros, reservas de caixa e relatórios periódicos."
       },
       {
         "criterion": "Conflitos",
-        "traditional": "Escalam para disputas pessoais e ações judiciais públicas.",
-        "structured": "Tratados em Fórum Familiar, mediação prévia e arbitragem sigilosa."
+        "traditional": "Viram brigas pessoais e processos judiciais públicos.",
+        "structured": "Tratados no conselho de família, com mediação prévia e arbitragem sigilosa."
       }
     ]
   },
   "methodology": [
     {
       "number": "01",
-      "title": "Escuta dos Núcleos Familiares",
-      "description": "Entrevistas individuais e confidenciais com fundadores e sucessores para mapear expectativas e pontos sensíveis."
+      "title": "Escuta da família",
+      "description": "Entrevistas individuais e confidenciais com fundadores e sucessores para entender expectativas e pontos sensíveis."
     },
     {
       "number": "02",
-      "title": "Desenho da Matriz de Órgãos",
-      "description": "Definição de papéis, mandatos, periodicidade e limites de alçada entre sócios, conselho e diretoria."
+      "title": "Desenho dos órgãos de decisão",
+      "description": "Definimos papéis, mandatos, frequência das reuniões e limites de decisão de sócios, conselho e diretoria."
     },
     {
       "number": "03",
-      "title": "Construção do Protocolo Familiar",
-      "description": "Redação colaborativa e validação jurídica em harmonia com o Contrato Social e o Acordo de Sócios."
+      "title": "Construção do protocolo familiar",
+      "description": "Redação em conjunto com a família e revisão jurídica para que o protocolo esteja alinhado ao contrato social e ao acordo de sócios."
     },
     {
       "number": "04",
-      "title": "Implantação dos Rituais",
-      "description": "Acompanhamento das primeiras reuniões de conselho e assembleia para consolidar a cultura de governança."
+      "title": "Implantação das reuniões",
+      "description": "Acompanhamos as primeiras reuniões de conselho e assembleia para consolidar a nova rotina de governança."
     }
   ],
   "quote": {
-    "eyebrow": "Fundamento IBGC",
+    "eyebrow": "Princípios do IBGC",
     "text": "Transparência, equidade, prestação de contas e responsabilidade corporativa são os pilares que mantêm famílias unidas e negócios prósperos.",
     "attribution": "Governança Corporativa e Familiar — FBA Advogados"
   },
   "faqs": [
     {
-      "question": "O Protocolo Familiar tem validade jurídica?",
-      "answer": "O Protocolo Familiar estabelece diretrizes éticas, culturais e organizacionais. Para garantir plena exigibilidade jurídica, refletimos suas cláusulas patrimoniais e políticas no Contrato Social e no Acordo de Sócios."
+      "question": "O que é protocolo familiar?",
+      "answer": "É um documento escrito pela própria família, com apoio jurídico, que define valores, regras de convivência com a empresa, critérios para herdeiros trabalharem no negócio, uso de bens comuns e formas de resolver conflitos."
     },
     {
-      "question": "Empresas de médio porte também se beneficiam de governança?",
-      "answer": "Sim. A governança é proporcional ao porte do grupo: pode começar com um conselho consultivo enxuto, regras claras de dividendos e um protocolo objetivo, evoluindo conforme o crescimento."
+      "question": "O protocolo familiar tem validade jurídica?",
+      "answer": "O protocolo funciona principalmente como um compromisso ético e organizacional da família. Para que as regras sobre patrimônio e decisões possam ser cobradas na Justiça, elas também são incluídas no contrato social e no acordo de sócios."
+    },
+    {
+      "question": "Empresas de médio porte também precisam de governança?",
+      "answer": "Sim. A governança deve ser proporcional ao tamanho do grupo. Pode começar com um conselho consultivo pequeno, uma política simples de distribuição de lucros e um protocolo objetivo, e evoluir à medida que a empresa cresce."
+    },
+    {
+      "question": "Qual é a diferença entre conselho de família e conselho de administração?",
+      "answer": "O conselho de família cuida dos assuntos da família em relação à empresa, como valores, educação dos herdeiros e convivência. O conselho de administração cuida da estratégia do negócio e acompanha a diretoria. Separar os dois evita que questões pessoais interfiram nas decisões empresariais."
     }
   ]
 }

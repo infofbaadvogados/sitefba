@@ -2,125 +2,140 @@
   "slug": "planejamento-sucessorio",
   "chapter": "04",
   "icon": "scale",
-  "eyebrow": "Sucessão & Eficiência Fiscal",
+  "eyebrow": "Sucessão e tributos",
   "title": "Planejamento Sucessório e Tributário",
   "shortTitle": "Planejamento Sucessório",
-  "summary": "Estratégias lícitas de transmissão patrimonial em vida, mitigação do impacto do ITCMD progressivo e adequação à reforma tributária para preservar a liquidez da família.",
-  "heroDescription": "Unimos Direito de Sucessões, Societário e Tributário para evitar a dilapidação patrimonial em inventários, estruturar liquidez sucessória e adequar a família às novas regras fiscais.",
-  "contextTitle": "Antecipar decisões reduz custos, conflitos e perda de liquidez",
+  "seoTitle": "Planejamento Sucessório e ITCMD em São Paulo",
+  "seoDescription": "Como planejar a herança em vida, reduzir custos de inventário e se adaptar ao ITCMD progressivo da Reforma Tributária. FBA Advogados, São Paulo.",
+  "summary": "Planejamos a transmissão do patrimônio ainda em vida, de forma legal, para reduzir custos com inventário e ITCMD e preservar o caixa da família.",
+  "heroDescription": "Planejamento sucessório é a organização, ainda em vida, de como o patrimônio será transmitido aos herdeiros. Unimos Direito das Sucessões, Societário e Tributário para evitar perdas em inventários, garantir dinheiro disponível para a sucessão e adaptar a família às novas regras de impostos.",
+  "contextTitle": "Planejar a sucessão com antecedência reduz custos, conflitos e falta de dinheiro",
   "contextParagraphs": [
-    "Em inventários não planejados, a combinação de ITCMD, despesas cartorárias, honorários e eventual venda apressada de imóveis para pagamento de tributos pode consumir parcela expressiva do patrimônio construído ao longo de décadas.",
-    "Com a obrigatoriedade da progressividade do ITCMD introduzida pela Reforma Tributária (EC 132/2023) e novas regras sobre tributação imobiliária e distribuição de lucros, o planejamento sucessório técnico deixou de ser opcional para famílias empresárias."
+    "Planejamento sucessório é o conjunto de medidas legais tomadas em vida, como doações, testamentos e holdings, para definir como os bens serão passados aos herdeiros, com menos custo, menos conflito e mais previsibilidade.",
+    "Em um inventário sem planejamento, a soma do ITCMD (imposto sobre herança e doação), das custas, dos honorários e da eventual venda às pressas de imóveis para pagar tributos pode consumir uma parte importante do patrimônio construído ao longo da vida.",
+    "Com a Reforma Tributária (Emenda Constitucional 132/2023), todos os estados passaram a ser obrigados a cobrar o ITCMD com alíquotas progressivas, ou seja, quanto maior a herança, maior a alíquota. Somadas às novas regras sobre aluguéis e distribuição de lucros, essas mudanças tornaram o planejamento sucessório essencial para famílias empresárias."
   ],
   "highlights": [
     {
       "label": "Reforma Tributária",
       "value": "ITCMD",
-      "caption": "Análise estadual das alíquotas progressivas e planejamento gradual de doações.",
+      "caption": "Análise das alíquotas do seu estado e planejamento de doações graduais.",
       "accent": "bordo"
     },
     {
-      "label": "Liquidez",
-      "value": "Proteção",
-      "caption": "Evita venda forçada de ativos imobilizados para quitar custos sucessórios.",
+      "label": "Caixa da família",
+      "value": "Liquidez",
+      "caption": "Evita a venda forçada de imóveis ou empresas para pagar os custos da sucessão.",
       "accent": "neutral"
     },
     {
       "label": "Segurança",
       "value": "Legalidade",
-      "caption": "Elisão fiscal estritamente fundamentada na legislação e jurisprudência atual.",
+      "caption": "Planejamento tributário dentro da lei, com base na legislação e nas decisões atuais dos tribunais.",
       "accent": "bronze"
     }
   ],
   "deliverables": [
     {
-      "title": "Estudo Comparativo de Cenários Sucessórios",
-      "description": "Simulação técnica entre inventário judicial, testamento, doação direta e transmissão estruturada via holding familiar."
+      "title": "Comparação de cenários de sucessão",
+      "description": "Simulamos os custos e prazos de cada caminho: inventário, testamento, doação direta e transmissão por meio de holding familiar."
     },
     {
-      "title": "Planejamento de Doações e Usufruto",
-      "description": "Organização escalonada de transmissões em vida respeitando a legítima, a parte disponível e as faixas estaduais de ITCMD."
+      "title": "Plano de doações com usufruto",
+      "description": "Organizamos doações graduais em vida, respeitando a legítima (a metade da herança reservada por lei aos herdeiros necessários) e as faixas de ITCMD do seu estado."
     },
     {
-      "title": "Testamentos e Diretivas Patrimoniais",
-      "description": "Redação de testamentos públicos ou cerrados alinhados aos instrumentos societários e pactos antenupciais dos herdeiros."
+      "title": "Testamentos",
+      "description": "Redigimos testamentos públicos ou cerrados alinhados aos documentos societários e aos pactos antenupciais dos herdeiros."
     },
     {
-      "title": "Adequação Tributária da Carteira Imobiliária",
-      "description": "Revisão da tributação sobre aluguéis, ganho de capital e impactos da LC 214/2025 sobre estruturas patrimoniais."
+      "title": "Tributação dos imóveis da família",
+      "description": "Revisamos a tributação dos aluguéis, do ganho de capital e os efeitos da Lei Complementar 214/2025 sobre a carteira de imóveis."
     },
     {
-      "title": "Planejamento de Distribuição de Lucros",
-      "description": "Adequação societária e financeira da retirada de dividendos conforme as atualizações legislativas federais vigentes."
+      "title": "Planejamento da distribuição de lucros",
+      "description": "Adequamos a retirada de lucros e dividendos às regras federais em vigor, incluindo a Lei nº 15.270/2025, que passou a tributar dividendos acima de determinado valor mensal."
     },
     {
-      "title": "Coordenação com Estruturas Internacionais",
-      "description": "Integração jurídica de bens no Brasil com ativos no exterior em conjunto com assessores financeiros e tributários."
+      "title": "Bens no exterior",
+      "description": "Integramos os bens no Brasil com investimentos e imóveis fora do país, em conjunto com assessores financeiros e tributários."
     }
   ],
   "comparison": {
-    "eyebrow": "Impacto Patrimonial",
-    "title": "Inventário Não Planejado vs. Sucessão Planejada",
-    "leftHeader": "Inventário Sem Planejamento",
-    "rightHeader": "Sucessão Planejada FBA",
+    "eyebrow": "Comparativo",
+    "title": "Inventário sem planejamento vs. sucessão planejada",
+    "leftHeader": "Inventário sem planejamento",
+    "rightHeader": "Sucessão planejada",
     "rows": [
       {
-        "criterion": "Tempo de Resolução",
-        "traditional": "Processos judiciais podem se estender por anos, travando vendas e decisões empresariais.",
-        "structured": "Transição organizada em vida, com sucessão administrativa imediata."
+        "criterion": "Tempo",
+        "traditional": "Processos judiciais podem levar anos, travando vendas e decisões da empresa.",
+        "structured": "Transição organizada em vida, com a administração passando aos sucessores sem interrupção."
       },
       {
-        "criterion": "Custo e Liquidez",
-        "traditional": "Concentração súbita de tributos e custas, frequentemente exigindo deságio na venda de bens.",
-        "structured": "Previsibilidade tributária, aproveitamento lícito de faixas e reserva de liquidez."
+        "criterion": "Custos e dinheiro disponível",
+        "traditional": "Impostos e custas cobrados de uma vez, muitas vezes obrigando a vender bens abaixo do valor.",
+        "structured": "Custos previstos com antecedência, uso legal das faixas de imposto e reserva de dinheiro para a sucessão."
       },
       {
-        "criterion": "Vontade dos Fundadores",
-        "traditional": "Partilha rígida e sujeita a disputas sobre avaliação e destinação de cada bem.",
-        "structured": "Destinação equilibrada respeitando a legítima e os interesses de cada herdeiro."
+        "criterion": "Vontade dos pais",
+        "traditional": "Partilha rígida, com disputas sobre o valor e o destino de cada bem.",
+        "structured": "Divisão equilibrada, respeitando a legítima e os interesses de cada herdeiro."
       },
       {
         "criterion": "Privacidade",
-        "traditional": "Inventários judiciais expõem o patrimônio familiar a autos frequentemente acessíveis.",
-        "structured": "Maior discrição por meio de instrumentos societários e acordos privados."
+        "traditional": "Inventários judiciais podem expor o patrimônio da família em processos acessíveis.",
+        "structured": "Mais discrição, com documentos societários e acordos privados."
       }
     ]
   },
   "methodology": [
     {
       "number": "01",
-      "title": "Inventário Patrimonial em Vida",
-      "description": "Mapeamento de ativos, titularidades, valores históricos e de mercado, além da árvore sucessória completa."
+      "title": "Levantamento do patrimônio",
+      "description": "Mapeamos bens, em nome de quem estão, valores históricos e de mercado, além de todos os herdeiros envolvidos."
     },
     {
       "number": "02",
-      "title": "Simulação Tributária e Jurídica",
-      "description": "Cálculo comparativo de cenários considerando legislação estadual do ITCMD e normas federais aplicáveis."
+      "title": "Simulação jurídica e tributária",
+      "description": "Comparamos os cenários considerando as regras do ITCMD do seu estado e as normas federais aplicáveis."
     },
     {
       "number": "03",
-      "title": "Estruturação dos Instrumentos",
-      "description": "Elaboração articulada de escrituras, alterações societárias, cláusulas restritivas e testamentos."
+      "title": "Elaboração dos documentos",
+      "description": "Preparamos escrituras, alterações societárias, cláusulas de proteção e testamentos, todos alinhados entre si."
     },
     {
       "number": "04",
-      "title": "Revisão Periódica",
-      "description": "Atualização do planejamento diante de novos investimentos, nascimentos, casamentos ou reformas fiscais."
+      "title": "Revisão periódica",
+      "description": "Atualizamos o planejamento quando há novos investimentos, nascimentos, casamentos ou mudanças nas leis tributárias."
     }
   ],
   "quote": {
-    "eyebrow": "Visão de Legado",
-    "text": "Planejar a sucessão é um ato de cuidado e responsabilidade com o patrimônio construído e com a harmonia das próximas gerações.",
+    "eyebrow": "Visão de legado",
+    "text": "Planejar a sucessão é um ato de cuidado com o patrimônio construído e com a harmonia das próximas gerações.",
     "attribution": "Planejamento Sucessório — FBA Advogados"
   },
   "faqs": [
     {
-      "question": "É possível planejar a sucessão respeitando todos os herdeiros necessários?",
-      "answer": "Sim. Todo planejamento sucessório conduzido pelo escritório observa rigorosamente a legítima (50% destinada aos herdeiros necessários) e utiliza a parte disponível e a organização de ativos de forma plenamente legal."
+      "question": "O que é planejamento sucessório?",
+      "answer": "É a organização, feita em vida, de como os bens de uma pessoa serão transmitidos aos herdeiros. Pode incluir doações, testamento, holding familiar e seguros, com o objetivo de reduzir custos, evitar conflitos e garantir que a vontade do titular seja respeitada dentro da lei."
     },
     {
-      "question": "O planejamento sucessório serve apenas para grandes fortunas?",
-      "answer": "Não. Famílias com imóveis, empresas operacionais ou participações relevantes já sofrem forte impacto de custos e conflitos em inventários, beneficiando-se de uma arquitetura proporcional ao seu patrimônio."
+      "question": "É possível planejar a sucessão respeitando todos os herdeiros necessários?",
+      "answer": "Sim, e isso é obrigatório. A lei reserva metade da herança (a legítima) aos herdeiros necessários: filhos, netos, pais e cônjuge, conforme o caso. O planejamento usa a outra metade (a parte disponível) e a organização dos bens de forma totalmente legal."
+    },
+    {
+      "question": "O planejamento sucessório serve só para grandes fortunas?",
+      "answer": "Não. Famílias com imóveis, uma empresa ou participações relevantes já enfrentam custos e conflitos importantes em inventários. O planejamento é feito na medida do patrimônio de cada família."
+    },
+    {
+      "question": "O que mudou no ITCMD com a Reforma Tributária?",
+      "answer": "A Emenda Constitucional 132/2023 tornou obrigatórias as alíquotas progressivas do ITCMD em todos os estados: quanto maior o valor transmitido, maior a alíquota, respeitado o teto de 8% fixado pelo Senado Federal. Também definiu que o imposto sobre bens móveis, como cotas e aplicações, é devido ao estado onde a pessoa falecida morava."
+    },
+    {
+      "question": "Doar bens em vida é melhor do que fazer inventário?",
+      "answer": "Depende do caso. A doação em vida permite planejar o pagamento do ITCMD, manter o controle com usufruto e evitar o inventário desses bens, mas precisa respeitar a legítima e ser calculada com cuidado. Por isso, comparamos os cenários antes de recomendar um caminho."
     }
   ]
 }

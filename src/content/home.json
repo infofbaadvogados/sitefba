@@ -1,149 +1,158 @@
 {
   "heroSlides": [
     {
-      "eyebrow": "Direito Societário • Holding Familiar • Governança",
-      "title": "Arquitetura jurídica para empresas,",
-      "highlight": "famílias e legados.",
-      "description": "Estruturamos holdings familiares, acordos de sócios e governança corporativa com rigor técnico, discrição e atendimento direto pela liderança na Avenida Paulista.",
-      "ctaLabel": "Explorar Holding Familiar",
+      "eyebrow": "Holding Familiar • Direito Societário • Sucessão",
+      "title": "Organizamos empresas e patrimônios familiares",
+      "highlight": "para durar gerações.",
+      "description": "Somos um escritório de advocacia na Avenida Paulista, em São Paulo. Criamos holdings familiares, acordos de sócios e planos de sucessão com linguagem clara e atendimento direto da sócia responsável.",
+      "ctaLabel": "Entenda a Holding Familiar",
       "ctaHref": "/atuacao/holding-familiar",
-      "secondaryLabel": "Agendar Reunião",
+      "secondaryLabel": "Agendar reunião",
       "secondaryHref": "/contato",
       "chapter": "01",
-      "panelTitle": "Arquitetura Patrimonial",
+      "panelTitle": "Holding Familiar",
+      "image": "/images/editorial/hero-paulista.jpg",
+      "imageAlt": "Edifícios corporativos da Avenida Paulista ao entardecer, onde fica a sede da FBA Advogados em São Paulo",
+      "imageCaption": "Sede na Avenida Paulista • São Paulo",
       "panelItems": [
-        "Doação de cotas com reserva de usufruto vitalício",
-        "Segregação entre patrimônio estratégico e risco operacional",
-        "Adequação legal frente ao ITCMD progressivo (EC 132/2023)"
+        "Doação de cotas aos herdeiros com os pais mantendo o controle (usufruto)",
+        "Separação entre o patrimônio da família e os riscos da empresa",
+        "Planejamento diante do novo ITCMD progressivo (EC 132/2023)"
       ]
     },
     {
-      "eyebrow": "Estrutura Empresarial • Acordos & Conselhos",
-      "title": "Segurança societária para crescer",
-      "highlight": "sem ruídos decisórios.",
-      "description": "Desenhamos contratos sociais, acordos confidenciais de sócios e regras claras de entrada, saída e quóruns qualificados para sociedades fechadas e grupos familiares.",
-      "ctaLabel": "Explorar Direito Societário",
+      "eyebrow": "Direito Societário • Acordo de Sócios",
+      "title": "Regras claras entre sócios",
+      "highlight": "para a empresa crescer sem impasses.",
+      "description": "Redigimos contratos sociais e acordos de sócios que definem, por escrito, como se decide, como um sócio entra ou sai e quanto vale a sua participação. Atendemos sociedades limitadas, S.A. fechadas e empresas familiares.",
+      "ctaLabel": "Entenda o Direito Societário",
       "ctaHref": "/atuacao/direito-societario",
-      "secondaryLabel": "Ver Todas as Áreas",
+      "secondaryLabel": "Ver todas as áreas",
       "secondaryHref": "/atuacao",
       "chapter": "02",
-      "panelTitle": "Blindagem Societária",
+      "panelTitle": "Acordo de Sócios",
+      "image": "/images/editorial/hero-boardroom.jpg",
+      "imageAlt": "Sala de reuniões em madeira e pedra natural, ambiente de reuniões reservadas entre sócios",
+      "imageCaption": "Assessoria societária • Reuniões reservadas",
       "panelItems": [
-        "Acordo de Sócios privado com critérios claros de valuation",
-        "Regras de voto, preferência e saída programada",
-        "Cláusula compromissória de mediação e arbitragem"
+        "Critérios definidos para calcular o valor das cotas na saída de um sócio",
+        "Regras de voto, preferência na compra e venda conjunta de cotas",
+        "Solução de conflitos por mediação e arbitragem, com sigilo"
       ]
     },
     {
-      "eyebrow": "Coesão Multigeracional • Reforma Tributária",
-      "title": "Governança que une tradição familiar",
-      "highlight": "e eficiência fiscal.",
-      "description": "Conectamos Protocolo Familiar, Conselhos e Planejamento Sucessório para proteger a liquidez do grupo e preparar a transição entre gerações com previsibilidade.",
-      "ctaLabel": "Explorar Governança",
+      "eyebrow": "Governança Familiar • Planejamento Sucessório",
+      "title": "Governança que mantém a família unida",
+      "highlight": "e a empresa saudável.",
+      "description": "Ajudamos famílias empresárias a separar o que é da família, o que é dos sócios e o que é da gestão. Criamos protocolo familiar, conselhos e um plano de sucessão para a passagem entre gerações acontecer com previsibilidade.",
+      "ctaLabel": "Entenda a Governança Familiar",
       "ctaHref": "/atuacao/governanca-corporativa",
-      "secondaryLabel": "Ler Insights Técnicos",
+      "secondaryLabel": "Ler artigos",
       "secondaryHref": "/insights",
       "chapter": "03",
-      "panelTitle": "Continuidade Geracional",
+      "panelTitle": "Governança e Sucessão",
+      "image": "/images/editorial/hero-legacy.jpg",
+      "imageAlt": "Detalhe arquitetônico em travertino e bronze, simbolizando solidez e continuidade entre gerações",
+      "imageCaption": "Governança e sucessão • Visão de longo prazo",
       "panelItems": [
-        "Separação prática entre Família, Propriedade e Gestão",
-        "Política formal de dividendos e reservas de liquidez",
-        "Critérios objetivos para herdeiros na administração"
+        "Separação entre família, sócios e gestão da empresa",
+        "Política escrita de distribuição de lucros e reserva de caixa",
+        "Critérios objetivos para herdeiros que desejam trabalhar na empresa"
       ]
     }
   ],
   "strategicThemes": {
-    "eyebrow": "Frentes Centrais",
-    "title": "Temas Estratégicos",
-    "viewAllLabel": "Ver todas as 5 áreas de atuação",
+    "eyebrow": "Áreas de atuação",
+    "title": "Como podemos ajudar",
+    "viewAllLabel": "Ver as 5 áreas de atuação",
     "viewAllHref": "/atuacao"
   },
   "methodSection": {
-    "eyebrow": "Método Consultivo FBA",
-    "title": "Do diagnóstico à governança contínua",
-    "description": "Estruturamos cada projeto com etapas previsíveis, transparência técnica e condução direta dos sócios — evitando soluções genéricas.",
-    "ctaLabel": "Conhecer o Escritório",
+    "eyebrow": "Como trabalhamos",
+    "title": "Do diagnóstico ao acompanhamento contínuo",
+    "description": "Cada projeto segue quatro etapas claras, com prazos combinados e a sócia responsável envolvida do início ao fim. Não usamos modelos prontos: a solução parte da realidade da sua empresa e da sua família.",
+    "ctaLabel": "Conhecer o escritório",
     "ctaHref": "/escritorio",
     "rows": [
       {
         "tag": "Etapa 01",
-        "eyebrow": "Diagnóstico & Inventário",
-        "title": "Mapeamento patrimonial, societário e familiar em profundidade",
-        "detail": "Levantamento de imóveis, empresas, contratos vigentes e regimes de bens."
+        "eyebrow": "Diagnóstico",
+        "title": "Entendemos o patrimônio, as empresas e a família",
+        "detail": "Levantamos imóveis, empresas, contratos em vigor e o regime de bens de cada casamento."
       },
       {
         "tag": "Etapa 02",
-        "eyebrow": "Modelagem Jurídica",
-        "title": "Arquitetura societária e simulações tributárias comparativas",
-        "detail": "Definição de holding, classes de cotas, quóruns e cenários de ITCMD."
+        "eyebrow": "Planejamento",
+        "title": "Desenhamos a estrutura e comparamos os custos",
+        "detail": "Definimos se há holding, como ficam as cotas e as regras de decisão, e simulamos o ITCMD e os demais tributos."
       },
       {
         "tag": "Etapa 03",
-        "eyebrow": "Instrumentos & Registro",
-        "title": "Contratos sociais, Acordo de Sócios, doações e Protocolo Familiar",
-        "detail": "Redação integrada sem lacunas entre o registro público e o acordo privado."
+        "eyebrow": "Documentos e registro",
+        "title": "Redigimos e registramos todos os documentos",
+        "detail": "Contrato social, acordo de sócios, doações e protocolo familiar escritos em conjunto, sem contradições entre eles."
       },
       {
         "tag": "Etapa 04",
-        "eyebrow": "Governança Contínua",
-        "title": "Implantação de conselhos, calendário de assembleias e acompanhamento",
-        "detail": "Atualização periódica diante de reformas legislativas e novos ciclos da família."
+        "eyebrow": "Acompanhamento",
+        "title": "Implantamos a governança e revisamos periodicamente",
+        "detail": "Acompanhamos reuniões e assembleias e atualizamos a estrutura quando a lei muda ou a família cresce."
       }
     ]
   },
   "comparisonSection": {
-    "eyebrow": "Análise Comparativa",
-    "title": "Estrutura Tradicional vs. Patrimônio e Empresas Estruturados",
-    "description": "A diferença prática entre reagir a eventos jurídicos críticos e estruturar o patrimônio e o quadro societário preventivamente.",
+    "eyebrow": "Comparativo",
+    "title": "Patrimônio sem planejamento vs. patrimônio organizado",
+    "description": "Veja a diferença entre esperar um problema acontecer e organizar antes o patrimônio da família e as regras da empresa.",
     "traditional": {
-      "eyebrow": "Estrutura Tradicional",
-      "title": "Bens na Pessoa Física e Contratos Genéricos",
+      "eyebrow": "Sem planejamento",
+      "title": "Bens no nome das pessoas e contratos genéricos",
       "items": [
         {
           "label": "Sucessão:",
-          "text": "Inventário judicial moroso, oneroso e sujeito a bloqueios de bens e liquidez."
+          "text": "Inventário demorado e caro, com bens e contas que podem ficar bloqueados durante o processo."
         },
         {
           "label": "Gestão:",
-          "text": "Condomínio indiviso entre herdeiros e contratos sociais sem critérios claros de voto ou saída."
+          "text": "Herdeiros viram coproprietários de tudo e precisam concordar em cada decisão; o contrato social não diz como votar ou sair."
         },
         {
           "label": "Risco:",
-          "text": "Patrimônio familiar exposto diretamente às contingências das operações empresariais."
+          "text": "Os bens da família ficam expostos às dívidas e aos processos da empresa."
         },
         {
-          "label": "Tributação:",
-          "text": "Exposição plena à tabela progressiva de aluguéis e ao ITCMD sem planejamento."
+          "label": "Tributos:",
+          "text": "Aluguéis tributados em até 27,5% no imposto de renda da pessoa física e ITCMD pago de uma só vez no inventário."
         }
       ]
     },
     "structured": {
-      "eyebrow": "Modelo Estruturado FBA",
-      "title": "Holding Familiar e Governança Societária",
+      "eyebrow": "Com planejamento FBA",
+      "title": "Holding familiar e regras societárias claras",
       "items": [
         {
           "label": "Sucessão em vida:",
-          "text": "Doação de cotas com reserva de usufruto vitalício preservando o comando integral dos fundadores."
+          "text": "Os pais doam as cotas aos filhos, mas mantêm o controle e a renda enquanto viverem (reserva de usufruto)."
         },
         {
-          "label": "Governança clara:",
-          "text": "Acordo de Sócios confidencial, quóruns qualificados e protocolo familiar para decisões seguras."
+          "label": "Regras claras:",
+          "text": "Acordo de sócios, regras de votação e protocolo familiar definem com antecedência como cada decisão é tomada."
         },
         {
-          "label": "Segregação de riscos:",
-          "text": "Isolamento societário e contábil entre patrimônio estratégico e empresas operacionais."
+          "label": "Riscos separados:",
+          "text": "Os bens da família ficam em uma empresa própria, separada da empresa que opera o negócio."
         },
         {
-          "label": "Eficiência fiscal lícita:",
-          "text": "Modelagem atualizada frente à EC 132/2023 e à LC 214/2025."
+          "label": "Tributação planejada e legal:",
+          "text": "Estrutura revisada de acordo com a Reforma Tributária (EC 132/2023 e LC 214/2025)."
         }
       ]
     }
   },
   "insightsSection": {
-    "eyebrow": "Publicações Técnicas",
-    "title": "Insights & Análises Jurídicas",
+    "eyebrow": "Artigos",
+    "title": "Artigos e análises jurídicas",
     "viewAllHref": "/insights",
-    "viewAllLabel": "Ver todas as publicações"
+    "viewAllLabel": "Ver todos os artigos"
   }
 }

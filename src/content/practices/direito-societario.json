@@ -2,125 +2,136 @@
   "slug": "direito-societario",
   "chapter": "02",
   "icon": "building",
-  "eyebrow": "Estrutura Empresarial",
+  "eyebrow": "Empresas e sócios",
   "title": "Direito Societário e Empresarial",
   "shortTitle": "Direito Societário",
-  "summary": "Assessoria consultiva estratégica para empresas fechadas e grupos familiares em constituição societária, acordos de sócios, entrada de investidores e prevenção de litígios.",
-  "heroDescription": "Construímos bases societárias sólidas para negócios em crescimento ou consolidação, alinhando interesses entre sócios fundadores, executivos e investidores com precisão contratual.",
-  "contextTitle": "Segurança jurídica para crescer sem ruídos societários",
+  "seoTitle": "Direito Societário e Acordo de Sócios em SP",
+  "seoDescription": "Contrato social, acordo de sócios, entrada e saída de sócios e conflitos societários. Advocacia em Direito Societário na Av. Paulista, São Paulo.",
+  "summary": "Orientamos empresas fechadas e grupos familiares na abertura da sociedade, no acordo de sócios, na entrada de investidores e na prevenção de conflitos entre sócios.",
+  "heroDescription": "O Direito Societário trata das regras que organizam uma empresa e a relação entre os seus sócios. Criamos bases sólidas para empresas em crescimento, alinhando os interesses de fundadores, executivos e investidores em documentos claros e bem redigidos.",
+  "contextTitle": "Regras claras entre sócios evitam conflitos que paralisam a empresa",
   "contextParagraphs": [
-    "Grande parte dos conflitos que paralisam empresas saudáveis nasce de contratos sociais genéricos, ausência de regras de saída (valuation e forma de pagamento) ou indefinição sobre limites de alçada dos administradores.",
-    "Nossa atuação societária vai além da rotina registral: desenhamos arquiteturas contratuais que antecipam cenários de sucessão, ingresso de terceiros, distribuição desproporcional de lucros e resolução sigilosa de divergências."
+    "Direito Societário é a área do Direito que define como uma empresa é organizada: quem são os sócios, quanto cada um possui, como as decisões são tomadas e o que acontece quando alguém entra, sai ou falece.",
+    "Muitos conflitos que travam empresas saudáveis começam em contratos sociais genéricos, sem regras para a saída de um sócio (como calcular o valor das cotas e como pagá-lo) ou sem limites claros para o que os administradores podem decidir sozinhos.",
+    "Nosso trabalho vai além do registro na Junta Comercial. Escrevemos regras que antecipam situações como sucessão, entrada de novos sócios, divisão de lucros diferente da proporção das cotas e solução sigilosa de divergências."
   ],
   "highlights": [
     {
       "label": "Alinhamento",
       "value": "Acordos",
-      "caption": "Regras privadas de voto, preferência, tag/drag along e saída programada.",
+      "caption": "Regras privadas de voto, preferência de compra, venda conjunta e saída de sócios.",
       "accent": "bordo"
     },
     {
-      "label": "Decisão",
-      "value": "Quóruns",
-      "caption": "Deliberações ordinárias e matérias estratégicas protegidas por quórum qualificado.",
+      "label": "Decisões",
+      "value": "Votação",
+      "caption": "Decisões estratégicas exigem maioria qualificada, protegendo todos os sócios.",
       "accent": "neutral"
     },
     {
       "label": "Sigilo",
       "value": "Arbitragem",
-      "caption": "Mediação prévia e cláusula compromissória para evitar exposição judicial.",
+      "caption": "Mediação e arbitragem para resolver conflitos sem exposição em processos públicos.",
       "accent": "bronze"
     }
   ],
   "deliverables": [
     {
-      "title": "Contratos Sociais e Estatutos sob Medida",
-      "description": "Estruturação de sociedades limitadas e sociedades anônimas de capital fechado com cláusulas adaptadas à realidade operacional."
+      "title": "Contratos sociais e estatutos sob medida",
+      "description": "Redigimos o contrato social de sociedades limitadas (Ltda.) e o estatuto de sociedades anônimas fechadas (S.A.) de acordo com a realidade da empresa, sem modelos prontos."
     },
     {
-      "title": "Acordos de Sócios e Acionistas",
-      "description": "Instrumento confidencial para regular bloco de voto, direito de preferência, não concorrência, política de dividendos e apuração de haveres."
+      "title": "Acordo de sócios e de acionistas",
+      "description": "Documento confidencial que define como os sócios votam em conjunto, quem tem preferência para comprar cotas, regras de não concorrência, distribuição de lucros e cálculo do valor das cotas na saída (apuração de haveres)."
     },
     {
-      "title": "Entrada e Saída Programada de Sócios",
-      "description": "Fluxos claros de notificação prévia, critérios de avaliação patrimonial (valuation) e parcelamento que preservam o caixa da empresa."
+      "title": "Entrada e saída de sócios",
+      "description": "Regras sobre aviso prévio, critérios para avaliar a participação (valuation) e pagamento parcelado, para que a saída de um sócio não comprometa o caixa da empresa."
     },
     {
-      "title": "Prevenção e Resolução de Conflitos Societários",
-      "description": "Mediação estratégica, renegociação de participações e condução de arbitragens ou litígios societários sensíveis."
+      "title": "Prevenção e solução de conflitos entre sócios",
+      "description": "Mediação, renegociação de participações e atuação em arbitragens e processos societários."
     },
     {
-      "title": "Assessoria Contínua de Secretariado Societário",
-      "description": "Elaboração de atas de assembleias e reuniões de sócios, livros societários, alterações contratuais e regularização cadastral."
+      "title": "Rotina societária da empresa",
+      "description": "Atas de reuniões e assembleias, livros societários, alterações do contrato social e regularização de cadastros."
     },
     {
-      "title": "Planos de Incentivo e Retenção (Partnership)",
-      "description": "Modelagem de ingresso de executivos-chave por meio de vesting, opções ou cotas sem diluição descontrolada dos fundadores."
+      "title": "Participação de executivos na sociedade",
+      "description": "Planos para que executivos-chave se tornem sócios aos poucos (vesting), recebam opções de compra ou cotas, sem diluir o controle dos fundadores."
     }
   ],
   "comparison": {
-    "eyebrow": "Instrumentos Complementares",
-    "title": "Contrato Social vs. Acordo de Sócios",
-    "leftHeader": "Contrato Social",
-    "rightHeader": "Acordo de Sócios",
+    "eyebrow": "Documentos complementares",
+    "title": "Contrato social vs. acordo de sócios: qual é a diferença?",
+    "leftHeader": "Contrato social",
+    "rightHeader": "Acordo de sócios",
     "rows": [
       {
         "criterion": "Publicidade",
-        "traditional": "Registro obrigatório na Junta Comercial, com acesso público a terceiros.",
-        "structured": "Instrumento privado e confidencial, arquivado na sede da sociedade."
+        "traditional": "Registrado na Junta Comercial e acessível a qualquer pessoa.",
+        "structured": "Documento privado e confidencial, guardado na sede da empresa."
       },
       {
         "criterion": "Conteúdo",
-        "traditional": "Capital social, sede, objeto, quotas e regras básicas de administração.",
-        "structured": "Bloco de voto, critérios de valuation, lock-up, saída programada e governança."
+        "traditional": "Capital social, endereço, atividade, cotas de cada sócio e regras básicas de administração.",
+        "structured": "Votação em conjunto, cálculo do valor das cotas, prazo mínimo sem vender (lock-up), saída de sócios e governança."
       },
       {
         "criterion": "Flexibilidade",
-        "traditional": "Alterações exigem arquivamento formal e atualização cadastral.",
-        "structured": "Atualização ágil conforme os ciclos de maturidade da empresa e dos sócios."
+        "traditional": "Qualquer mudança exige nova alteração registrada na Junta Comercial.",
+        "structured": "Pode ser atualizado com mais agilidade, conforme a empresa e os sócios amadurecem."
       },
       {
-        "criterion": "Força Vinculante",
-        "traditional": "Rege a relação perante terceiros e órgãos públicos.",
-        "structured": "Vincula a sociedade, administradores e herdeiros signatários com execução específica."
+        "criterion": "Quem fica obrigado",
+        "traditional": "Vale perante terceiros, como bancos, fornecedores e órgãos públicos.",
+        "structured": "Obriga a empresa, os administradores e os herdeiros que assinarem, e pode ser cobrado na Justiça."
       }
     ]
   },
   "methodology": [
     {
       "number": "01",
-      "title": "Auditoria Societária",
-      "description": "Revisão de contratos vigentes, atas, quadro societário atual e mapeamento de vulnerabilidades decisórias."
+      "title": "Revisão dos documentos da empresa",
+      "description": "Analisamos contratos, atas e o quadro de sócios atual para identificar pontos frágeis nas regras de decisão."
     },
     {
       "number": "02",
-      "title": "Alinhamento com os Sócios",
-      "description": "Reuniões estruturadas para definir expectativas de crescimento, dividendos, papéis executivos e cenários de saída."
+      "title": "Conversa com os sócios",
+      "description": "Reuniões para alinhar expectativas sobre crescimento, lucros, papéis de cada sócio e possíveis saídas."
     },
     {
       "number": "03",
-      "title": "Redação Técnica dos Instrumentos",
-      "description": "Elaboração integrada de contrato/estatuto social e acordo de sócios sem contradições interpretativas."
+      "title": "Redação dos documentos",
+      "description": "Escrevemos o contrato ou estatuto social e o acordo de sócios em conjunto, para que um não contradiga o outro."
     },
     {
       "number": "04",
-      "title": "Implantação e Registro",
-      "description": "Formalização de assinaturas, arquivamento na Junta Comercial e orientação prática para a diretoria."
+      "title": "Assinatura e registro",
+      "description": "Coletamos as assinaturas, registramos na Junta Comercial e orientamos a diretoria sobre a aplicação prática das regras."
     }
   ],
   "quote": {
-    "eyebrow": "Estabilidade Empresarial",
-    "text": "Contratos societários bem estruturados não são feitos para tempos de crise — são desenhados para garantir que a crise nunca paralise a empresa.",
-    "attribution": "Prática Societária — FBA Advogados"
+    "eyebrow": "Estabilidade da empresa",
+    "text": "Bons contratos societários não são feitos para a crise. São feitos para que uma crise nunca paralise a empresa.",
+    "attribution": "Direito Societário — FBA Advogados"
   },
   "faqs": [
     {
-      "question": "Empresas limitadas (Ltda.) podem ter Acordo de Sócios?",
-      "answer": "Sim. Com a aplicação supletiva da Lei das S.A. prevista no contrato social, o Acordo de Sócios em sociedades limitadas possui plena validade jurídica e força vinculante entre sócios e administradores."
+      "question": "O que é um acordo de sócios?",
+      "answer": "É um contrato assinado entre os sócios de uma empresa para definir regras que não precisam ficar públicas no contrato social, como votação em conjunto, preferência na compra de cotas, cálculo do valor das cotas na saída de um sócio, distribuição de lucros e formas de resolver conflitos."
+    },
+    {
+      "question": "Sociedades limitadas (Ltda.) podem ter acordo de sócios?",
+      "answer": "Sim. O acordo de sócios é válido em sociedades limitadas. Quando o contrato social prevê a aplicação da Lei das S.A. (Lei nº 6.404/1976) de forma supletiva, o acordo ganha ainda mais força para ser cumprido pela empresa e pelos administradores."
     },
     {
       "question": "Qual é o melhor momento para revisar o contrato social?",
-      "answer": "Sempre antes de momentos críticos: crescimento acelerado, entrada de novos sócios ou investidores, ingresso de familiares na operação ou aquisição de ativos relevantes."
+      "answer": "Antes de momentos importantes: crescimento acelerado, entrada de novos sócios ou investidores, ingresso de familiares na empresa ou compra de bens relevantes. Revisar depois que o conflito começa é sempre mais difícil e mais caro."
+    },
+    {
+      "question": "O que acontece com as cotas quando um sócio falece?",
+      "answer": "Depende do que diz o contrato social. Sem regra específica, o Código Civil prevê, em regra, que as cotas sejam pagas aos herdeiros pelo seu valor (apuração de haveres), mas o contrato pode permitir o ingresso dos herdeiros na sociedade. Definir isso com antecedência evita disputas e impactos no caixa."
     }
   ]
 }

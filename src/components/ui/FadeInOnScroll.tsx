@@ -5,6 +5,8 @@ import type { ReactNode } from "react";
 
 interface FadeInOnScrollProps {
   children: ReactNode;
+  id?: string;
+  title?: string;
   className?: string;
   delay?: number;
   y?: number;
@@ -12,25 +14,33 @@ interface FadeInOnScrollProps {
 
 export function FadeInOnScroll({
   children,
+  id,
+  title,
   className = "",
   delay = 0,
-  y = 48,
+  y = 14,
 }: FadeInOnScrollProps) {
   const prefersReducedMotion = useReducedMotion();
 
   if (prefersReducedMotion) {
-    return <div className={className}>{children}</div>;
+    return (
+      <div id={id} title={title} className={className}>
+        {children}
+      </div>
+    );
   }
 
   return (
     <motion.div
-      initial={{ opacity: 0, y, scale: 0.985 }}
-      whileInView={{ opacity: 1, y: 0, scale: 1 }}
-      viewport={{ once: false, amount: 0.04, margin: "-20px 0px -20px 0px" }}
+      id={id}
+      title={title}
+      initial={{ opacity: 0, y }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.12 }}
       transition={{
-        duration: 0.95,
-        delay,
-        ease: [0.16, 1, 0.3, 1],
+        duration: 0.36,
+        delay: Math.min(delay, 0.2),
+        ease: [0.23, 1, 0.32, 1],
       }}
       className={className}
     >

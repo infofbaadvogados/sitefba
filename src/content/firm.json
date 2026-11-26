@@ -1,57 +1,62 @@
 {
   "hero": {
     "eyebrow": "O Escritório",
-    "title": "Advocacia boutique orientada à continuidade empresarial e patrimonial",
-    "description": "Sediada na Avenida Paulista, em São Paulo, a FBA Advogados reúne profundidade em Direito Societário, Empresarial e Planejamento Patrimonial para assessorar empresários, sócios e famílias em decisões estruturais."
+    "title": "Escritório de advocacia para empresas e famílias empresárias em São Paulo",
+    "description": "A FBA Advogados fica na Avenida Paulista, em São Paulo. Atuamos em Direito Societário, Direito Empresarial e Planejamento Patrimonial, orientando empresários, sócios e famílias em decisões que afetam o negócio e o patrimônio por muitos anos."
+  },
+  "editorialImage": {
+    "src": "/images/editorial/firm-architecture.jpg",
+    "alt": "Recepção em travertino, madeira escura e bronze, representando o atendimento presencial da FBA Advogados",
+    "caption": "Atendimento presencial na Avenida Paulista ou por videoconferência"
   },
   "purpose": {
-    "eyebrow": "Propósito Estratégico",
-    "title": "Unimos precisão societária e sensibilidade para o legado familiar",
+    "eyebrow": "Nosso propósito",
+    "title": "Cuidamos da empresa e do patrimônio da família ao mesmo tempo",
     "paragraphs": [
-      "Empresas familiares e sociedades fechadas enfrentam um desafio singular: decisões jurídicas sobre capital, contratos e sucessão impactam ao mesmo tempo a performance operacional do negócio e a harmonia entre sócios e herdeiros.",
-      "A FBA Advogados nasceu para atuar exatamente nessa interseção. Em vez de entregar minutas padronizadas, conduzimos diagnósticos individualizados que conectam o Contrato Social, o Acordo de Sócios, a estrutura de Holding Familiar, o Protocolo Familiar e a eficiência tributária lícita."
+      "Em empresas familiares e sociedades fechadas, uma decisão jurídica raramente afeta só o negócio. Uma regra sobre cotas, contratos ou sucessão mexe também com a relação entre sócios, cônjuges e herdeiros.",
+      "Por isso, a FBA Advogados trabalha exatamente nesse ponto de encontro. Em vez de usar modelos prontos, analisamos cada caso e fazemos com que o contrato social, o acordo de sócios, a holding familiar, o protocolo familiar e o planejamento tributário funcionem juntos, sem contradições."
     ],
-    "headquartersLabel": "Sede Institucional"
+    "headquartersLabel": "Endereço da sede"
   },
   "advisoryPillars": [
     {
-      "title": "Atuação Direta e Personalizada",
-      "description": "Cada estrutura societária ou sucessória é conduzida com envolvimento direto da liderança técnica, evitando soluções padronizadas."
+      "title": "Atendimento direto da sócia",
+      "description": "A sócia responsável participa de cada projeto do início ao fim. Você não é repassado para equipes que não conhecem o seu caso."
     },
     {
-      "title": "Visão Multidisciplinar Integrada",
-      "description": "Conexão coordenada entre Direito Societário, Tributário, Sucessório e Contabilidade Estratégica para decisões consistentes."
+      "title": "Visão integrada",
+      "description": "Coordenamos as áreas societária, tributária, sucessória e contábil para que todas as decisões caminhem na mesma direção."
     },
     {
-      "title": "Sigilo e Discrição Institucional",
-      "description": "Protocolos rigorosos de confidencialidade para assuntos familiares, quadros societários e operações empresariais reservadas."
+      "title": "Sigilo e discrição",
+      "description": "Assuntos de família, de sócios e de operações empresariais são tratados com regras rígidas de confidencialidade."
     }
   ],
   "values": [
     {
       "number": "01",
-      "title": "Rigor Técnico",
-      "description": "Cada estrutura societária, acordo ou planejamento sucessório é fundamentado na legislação vigente, jurisprudência atualizada e leitura econômica real."
+      "title": "Rigor técnico",
+      "description": "Toda estrutura, acordo ou plano sucessório é fundamentado na lei em vigor, nas decisões recentes dos tribunais e na realidade econômica do cliente."
     },
     {
       "number": "02",
-      "title": "Discrição Absoluta",
-      "description": "Assuntos patrimoniais e familiares exigem ambiente sigiloso, linguagem sóbria e proteção rigorosa de informações estratégicas."
+      "title": "Discrição",
+      "description": "Patrimônio e família exigem ambiente reservado, linguagem sóbria e proteção cuidadosa das informações."
     },
     {
       "number": "03",
-      "title": "Visão de Longo Prazo",
-      "description": "Não buscamos atalhos de curto prazo. Projetamos soluções jurídicas sustentáveis para resistir a auditorias, ciclos de mercado e transições geracionais."
+      "title": "Visão de longo prazo",
+      "description": "Não buscamos atalhos. Criamos soluções que continuam válidas diante de fiscalizações, mudanças de mercado e da passagem entre gerações."
     },
     {
       "number": "04",
-      "title": "Proximidade com os Sócios",
-      "description": "Atuação boutique com interlocução direta entre clientes, fundadores, conselheiros e a liderança técnica do escritório."
+      "title": "Proximidade",
+      "description": "Conversamos diretamente com fundadores, sócios, herdeiros e conselheiros, sem intermediários."
     }
   ],
   "quote": {
-    "eyebrow": "Visão de Futuro",
-    "text": "Proteger hoje o patrimônio construído para que a família siga unida e os negócios prosperem com solidez nas próximas décadas.",
+    "eyebrow": "Visão de futuro",
+    "text": "Organizar hoje o patrimônio construído para que a família continue unida e os negócios sigam firmes nas próximas décadas.",
     "attribution": "FBA Advogados"
   }
 }

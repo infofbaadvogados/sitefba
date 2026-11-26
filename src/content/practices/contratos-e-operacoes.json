@@ -2,125 +2,135 @@
   "slug": "contratos-e-operacoes",
   "chapter": "05",
   "icon": "file-text",
-  "eyebrow": "Operações Estratégicas",
+  "eyebrow": "Operações empresariais",
   "title": "Contratos Empresariais, M&A e Reorganizações",
-  "shortTitle": "Contratos & M&A",
-  "summary": "Condução técnica de fusões, aquisições, cisões, incorporações e contratos empresariais complexos com foco em alocação precisa de riscos e agilidade negocial.",
-  "heroDescription": "Apoiamos empresários, holdings e grupos familiares em operações estratégicas de compra e venda de empresas, reorganizações societárias e negociação de contratos de alto valor.",
-  "contextTitle": "Precisão contratual nas decisões que transformam o negócio",
+  "shortTitle": "Contratos e M&A",
+  "seoTitle": "M&A e Contratos Empresariais em São Paulo",
+  "seoDescription": "Compra e venda de empresas (M&A), due diligence, cisão, incorporação e contratos empresariais. Advocacia na Av. Paulista, São Paulo.",
+  "summary": "Conduzimos compras e vendas de empresas, cisões, incorporações e contratos empresariais complexos, distribuindo com clareza os riscos entre as partes.",
+  "heroDescription": "M&A (do inglês mergers and acquisitions) é o nome dado às operações de fusão, compra e venda de empresas. Assessoramos empresários, holdings e grupos familiares nessas operações, em reorganizações societárias e na negociação de contratos empresariais de alto valor.",
+  "contextTitle": "Contratos precisos nas decisões que transformam o negócio",
   "contextParagraphs": [
-    "Operações de aquisição, venda parcial de participação, cisão de unidades de negócio ou celebração de parcerias comerciais estratégicas exigem uma leitura jurídica que compreenda profundamente o modelo econômico da empresa.",
-    "Nossa equipe conduz cada etapa — da carta de intenções e due diligence ao fechamento (closing) e integração pós-operação — protegendo o patrimônio dos sócios contra contingências ocultas e ambiguidades contratuais."
+    "Operações como a compra de uma empresa, a venda de parte da participação, a divisão de um negócio em duas empresas (cisão) ou uma parceria comercial estratégica exigem um olhar jurídico que entenda como a empresa ganha dinheiro.",
+    "Acompanhamos todas as etapas: da carta de intenções e da auditoria jurídica (due diligence) até a assinatura final (closing) e a integração depois da operação, protegendo o patrimônio dos sócios contra dívidas ocultas e cláusulas ambíguas."
   ],
   "highlights": [
     {
-      "label": "Transações",
+      "label": "Compra e venda",
       "value": "M&A",
-      "caption": "Assessoria completa para vendedores e compradores em operações societárias.",
+      "caption": "Assessoria completa a vendedores e compradores de empresas e participações.",
       "accent": "bordo"
     },
     {
       "label": "Reorganização",
       "value": "Grupos",
-      "caption": "Cisões, incorporações e transformações para ganho de eficiência operacional.",
+      "caption": "Cisões, incorporações e transformações para tornar o grupo mais eficiente.",
       "accent": "neutral"
     },
     {
       "label": "Contratos",
       "value": "Segurança",
-      "caption": "Redação e revisão estratégica com matriz clara de responsabilidades e garantias.",
+      "caption": "Redação e revisão com responsabilidades e garantias claras para cada parte.",
       "accent": "bronze"
     }
   ],
   "deliverables": [
     {
-      "title": "Compra e Venda de Participações (M&A)",
-      "description": "Elaboração e negociação de NDA, Memorando de Entendimentos (MoU), Contrato de Compra e Venda de Quotas/Ações (SPA) e garantias."
+      "title": "Compra e venda de empresas e participações (M&A)",
+      "description": "Elaboração e negociação do acordo de confidencialidade (NDA), do memorando de entendimentos (MoU), do contrato de compra e venda de cotas ou ações (SPA) e das garantias da operação."
     },
     {
-      "title": "Due Diligence Jurídica",
-      "description": "Auditoria societária, contratual e de contingências para embasar precificação, ajustes de preço e cláusulas de indenização."
+      "title": "Auditoria jurídica (due diligence)",
+      "description": "Análise dos documentos societários, contratos e riscos da empresa-alvo para embasar o preço, eventuais ajustes e as cláusulas de indenização."
     },
     {
-      "title": "Reorganizações Societárias",
-      "description": "Condução jurídica de cisões, fusões, incorporações e transformações de tipo societário entre empresas do mesmo grupo."
+      "title": "Reorganizações societárias",
+      "description": "Cisão (divisão de uma empresa), fusão, incorporação (uma empresa absorve outra) e transformação do tipo societário entre empresas do mesmo grupo."
     },
     {
-      "title": "Contratos Comerciais e Imobiliários Corporativos",
-      "description": "Contratos de distribuição, fornecimento estratégico, prestação de serviços complexos, locações built-to-suit e parcerias."
+      "title": "Contratos comerciais e imobiliários",
+      "description": "Contratos de distribuição, fornecimento, prestação de serviços complexos, locações sob medida (built to suit) e parcerias."
     },
     {
-      "title": "Joint Ventures e Parcerias Estratégicas",
-      "description": "Estruturação de veículos societários ou contratuais para novos negócios com governança compartilhada e regras de saída."
+      "title": "Joint ventures e parcerias",
+      "description": "Estruturação de novos negócios em conjunto com outras empresas, com regras de decisão compartilhada e de saída."
     },
     {
-      "title": "Gestão Preventiva de Riscos Contratuais",
-      "description": "Revisão de carteira de contratos críticos com foco em garantias, penalidades equilibradas, LGPD e resolução arbitral."
+      "title": "Prevenção de riscos em contratos",
+      "description": "Revisão dos contratos mais importantes da empresa, com foco em garantias, multas equilibradas, LGPD e solução de conflitos por arbitragem."
     }
   ],
   "comparison": {
-    "eyebrow": "Gestão de Risco",
-    "title": "Negociação Sem Assessoria Dedicada vs. Condução Técnica FBA",
-    "leftHeader": "Contratos Padronizados",
-    "rightHeader": "Arquitetura Contratual FBA",
+    "eyebrow": "Gestão de riscos",
+    "title": "Negociar sem assessoria vs. com assessoria jurídica dedicada",
+    "leftHeader": "Contratos padronizados",
+    "rightHeader": "Contratos sob medida",
     "rows": [
       {
-        "criterion": "Contingências Passadas",
-        "traditional": "Passivos ocultos descobertos apenas após o fechamento da operação.",
-        "structured": "Mapeamento prévio via due diligence com mecanismos de retenção e indenização."
+        "criterion": "Dívidas do passado",
+        "traditional": "Dívidas ocultas da empresa são descobertas só depois da compra.",
+        "structured": "Riscos identificados antes, na due diligence, com retenção de parte do preço e direito a indenização."
       },
       {
-        "criterion": "Clareza Negocial",
-        "traditional": "Cláusulas genéricas que geram interpretações divergentes na execução.",
-        "structured": "Obrigações, metas (earn-out) e condições precedentes descritas com rigor técnico."
+        "criterion": "Clareza do negócio",
+        "traditional": "Cláusulas genéricas geram interpretações diferentes na hora de cumprir.",
+        "structured": "Obrigações, metas que ajustam o preço (earn-out) e condições para fechar o negócio descritas com precisão."
       },
       {
-        "criterion": "Saída e Rescisão",
-        "traditional": "Multas desproporcionais ou lacunas sobre propriedade intelectual e clientes.",
+        "criterion": "Saída e rescisão",
+        "traditional": "Multas desproporcionais ou falta de regras sobre marca, tecnologia e clientes.",
         "structured": "Regras equilibradas de transição, confidencialidade e não concorrência."
       },
       {
-        "criterion": "Resolução de Disputas",
-        "traditional": "Judicialização lenta e pública em caso de inadimplemento.",
-        "structured": "Escalonamento com negociação direta, mediação e arbitragem especializada."
+        "criterion": "Solução de conflitos",
+        "traditional": "Processo judicial lento e público em caso de descumprimento.",
+        "structured": "Etapas de negociação direta, mediação e arbitragem especializada."
       }
     ]
   },
   "methodology": [
     {
       "number": "01",
-      "title": "Entendimento do Negócio e Estratégia",
-      "description": "Imersão nos objetivos comerciais da operação e definição dos pontos inegociáveis para os sócios."
+      "title": "Entendimento do negócio",
+      "description": "Entendemos os objetivos comerciais da operação e o que é inegociável para os sócios."
     },
     {
       "number": "02",
-      "title": "Auditoria e Mapeamento de Riscos",
-      "description": "Levantamento documental e jurídico para quantificar riscos e estruturar proteções contratuais."
+      "title": "Auditoria e mapeamento de riscos",
+      "description": "Levantamos documentos e informações jurídicas para medir os riscos e definir as proteções no contrato."
     },
     {
       "number": "03",
-      "title": "Negociação e Redação",
-      "description": "Condução objetiva das rodadas de negociação preservando o relacionamento comercial entre as partes."
+      "title": "Negociação e redação",
+      "description": "Conduzimos as rodadas de negociação de forma objetiva, preservando a relação comercial entre as partes."
     },
     {
       "number": "04",
-      "title": "Fechamento e Pós-Operação",
-      "description": "Verificação das condições precedentes, assinatura, registros societários e acompanhamento da transição."
+      "title": "Fechamento e pós-operação",
+      "description": "Conferimos as condições para o fechamento, coletamos assinaturas, fazemos os registros societários e acompanhamos a transição."
     }
   ],
   "quote": {
-    "eyebrow": "Rigor Operacional",
-    "text": "Em operações societárias, a qualidade da arquitetura jurídica define não apenas o fechamento do negócio, mas a tranquilidade dos anos seguintes.",
+    "eyebrow": "Rigor nas operações",
+    "text": "Em uma operação societária, a qualidade dos contratos define não só o fechamento do negócio, mas a tranquilidade dos anos seguintes.",
     "attribution": "Contratos e Operações — FBA Advogados"
   },
   "faqs": [
     {
-      "question": "Quando envolver o escritório em uma venda ou aquisição de empresa?",
-      "answer": "O momento ideal é antes da assinatura de qualquer proposta vinculante ou Memorando de Entendimentos (MoU), quando ainda há ampla margem para estruturar preço, garantias e estrutura tributária."
+      "question": "O que é M&A?",
+      "answer": "M&A é a sigla em inglês para mergers and acquisitions, ou fusões e aquisições. O termo reúne as operações de compra e venda de empresas ou de participações, fusões, incorporações e associações entre empresas."
+    },
+    {
+      "question": "O que é due diligence?",
+      "answer": "É uma auditoria feita antes da compra de uma empresa para verificar documentos, contratos, dívidas, processos e riscos. O resultado ajuda a definir o preço, as garantias e as cláusulas de indenização do contrato."
+    },
+    {
+      "question": "Quando envolver o advogado na venda ou compra de uma empresa?",
+      "answer": "O ideal é antes de assinar qualquer proposta vinculante ou memorando de entendimentos (MoU). Nessa fase, ainda há espaço para negociar preço, garantias e a melhor estrutura tributária da operação."
     },
     {
       "question": "O escritório atua em reorganizações internas de grupos familiares?",
-      "answer": "Sim. Cisões e incorporações internas são ferramentas frequentes para separar ramos de atividade, preparar uma unidade para venda ou organizar ativos sob uma holding controladora."
+      "answer": "Sim. Cisões e incorporações entre empresas do mesmo grupo são usadas com frequência para separar atividades, preparar uma unidade para venda ou reunir os bens sob uma holding."
     }
   ]
 }

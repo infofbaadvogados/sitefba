@@ -9,9 +9,10 @@ async function main() {
     process.exit(1);
   }
 
-  const result = await seedInsightsIntoDb();
+  const updateExisting = process.argv.includes("--sync");
+  const result = await seedInsightsIntoDb({ updateExisting });
   console.log(
-    `Seed concluído: ${result.inserted} artigo(s) inserido(s), ${result.skipped} já existente(s).`,
+    `Seed concluído: ${result.inserted} inserido(s), ${result.updated} atualizado(s), ${result.skipped} mantido(s).`,
   );
 }
 

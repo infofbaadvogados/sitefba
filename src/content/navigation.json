@@ -3,7 +3,7 @@
     { "label": "O Escritório", "href": "/escritorio" },
     { "label": "Atuação", "href": "/atuacao" },
     { "label": "Equipe", "href": "/equipe" },
-    { "label": "Insights", "href": "/insights" }
+    { "label": "Artigos", "href": "/insights" }
   ],
   "megaMenus": {
     "atuacao": {
@@ -16,19 +16,19 @@
             {
               "label": "Holding Familiar e Proteção Patrimonial",
               "href": "/atuacao/holding-familiar",
-              "sub": "Controladoras, imóveis e reserva de usufruto"
+              "sub": "Organize imóveis e empresas da família"
             },
             {
               "label": "Planejamento Sucessório e Tributário",
               "href": "/atuacao/planejamento-sucessorio",
-              "sub": "ITCMD progressivo, doações e Reforma Tributária"
+              "sub": "Herança, doações e o novo ITCMD"
             },
             {
-              "label": "Cláusulas Restritivas e Blindagem",
+              "label": "Cláusulas de Proteção nas Doações",
               "href": "/atuacao/holding-familiar#servicos"
             },
             {
-              "label": "Comparativo: Pessoa Física vs. Holding",
+              "label": "Bens na Pessoa Física ou na Holding?",
               "href": "/atuacao/holding-familiar#comparativo"
             }
           ]
@@ -40,19 +40,19 @@
             {
               "label": "Direito Societário e Empresarial",
               "href": "/atuacao/direito-societario",
-              "sub": "Contratos sociais, acordos de sócios e quóruns"
+              "sub": "Contrato social, acordo de sócios e regras de decisão"
             },
             {
               "label": "Governança Corporativa e Familiar",
               "href": "/atuacao/governanca-corporativa",
-              "sub": "Protocolo familiar, conselhos e profissionalização"
+              "sub": "Protocolo familiar e conselhos"
             },
             {
-              "label": "Contrato Social vs. Acordo de Sócios",
+              "label": "Contrato Social ou Acordo de Sócios?",
               "href": "/atuacao/direito-societario#comparativo"
             },
             {
-              "label": "Modelo dos Três Círculos",
+              "label": "Família, Sócios e Gestão",
               "href": "/atuacao/governanca-corporativa#servicos"
             }
           ]
@@ -64,15 +64,15 @@
             {
               "label": "Contratos Empresariais, M&A e Reorganizações",
               "href": "/atuacao/contratos-e-operacoes",
-              "sub": "Cisões, incorporações, due diligence e SPA"
+              "sub": "Compra e venda de empresas e reorganizações"
             },
             {
               "label": "Todas as Áreas de Atuação",
               "href": "/atuacao",
-              "sub": "Panorama integrado das 5 frentes do escritório"
+              "sub": "Conheça as 5 áreas do escritório"
             },
             {
-              "label": "Agendar Diagnóstico Jurídico",
+              "label": "Agendar Reunião",
               "href": "/contato"
             }
           ]
@@ -83,7 +83,7 @@
       "heading": "Navegar por Assunto",
       "href": "/insights",
       "links": [
-        { "label": "Todas as Publicações e Notas Técnicas", "href": "/insights" },
+        { "label": "Todos os Artigos", "href": "/insights" },
         {
           "label": "Holding Familiar e Usufruto",
           "href": "/atuacao/holding-familiar"
@@ -105,8 +105,8 @@
           "heading": "O Escritório",
           "href": "/escritorio",
           "links": [
-            { "label": "Quem Somos e Método Consultivo", "href": "/escritorio" },
-            { "label": "Sócios e Liderança Técnica", "href": "/equipe" },
+            { "label": "Quem Somos e Como Trabalhamos", "href": "/escritorio" },
+            { "label": "Sócios e Equipe", "href": "/equipe" },
             { "label": "Política de Privacidade (LGPD)", "href": "/privacidade" },
             { "label": "Aviso Legal e Sigilo Profissional", "href": "/aviso-legal" }
           ]
@@ -121,9 +121,9 @@
               "sub": "Av. Paulista, 1765, 7º andar, Conj. 72"
             },
             {
-              "label": "Agendar Reunião Estratégica",
+              "label": "Agendar Reunião",
               "href": "/contato",
-              "sub": "Presencial ou videoconferência reservada"
+              "sub": "Presencial ou por videoconferência"
             }
           ]
         }
@@ -133,7 +133,7 @@
   "footerInstitutionalLinks": [
     { "label": "O Escritório", "href": "/escritorio" },
     { "label": "Sócios e Equipe", "href": "/equipe" },
-    { "label": "Insights e Artigos", "href": "/insights" },
+    { "label": "Artigos", "href": "/insights" },
     { "label": "Contato", "href": "/contato" },
     { "label": "Política de Privacidade (LGPD)", "href": "/privacidade" },
     { "label": "Aviso Legal e Sigilo", "href": "/aviso-legal" }

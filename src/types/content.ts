@@ -23,6 +23,10 @@ export interface SiteConfig {
   address: SiteAddress;
   oabNotice: string;
   confidentialityNotice: string;
+  defaultTitle?: string;
+  keywords?: string[];
+  areaServed?: string[];
+  sameAs?: string[];
 }
 
 export interface NavLinkItem {
@@ -82,6 +86,9 @@ export interface HeroSlide {
   chapter: string;
   panelTitle: string;
   panelItems: string[];
+  image?: string;
+  imageAlt?: string;
+  imageCaption?: string;
 }
 
 export interface MethodRow {
@@ -151,6 +158,11 @@ export interface FirmContent {
     eyebrow: string;
     title: string;
     description: string;
+  };
+  editorialImage?: {
+    src: string;
+    alt: string;
+    caption: string;
   };
   purpose: {
     eyebrow: string;
@@ -246,6 +258,8 @@ export interface PracticeArea {
   eyebrow: string;
   title: string;
   shortTitle: string;
+  seoTitle?: string;
+  seoDescription?: string;
   summary: string;
   heroDescription: string;
   contextTitle: string;
