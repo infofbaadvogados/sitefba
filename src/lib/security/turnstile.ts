@@ -21,7 +21,10 @@ function isAllowedTurnstileHostname(hostname: string | undefined): boolean {
   if (!hostname) return false;
   const normalized = hostname.trim().toLowerCase();
 
-  if (process.env.NODE_ENV !== "production") {
+  const isLocalRuntime =
+    process.env.NODE_ENV !== "production" || process.env.VERCEL !== "1";
+
+  if (isLocalRuntime) {
     if (normalized === "localhost" || normalized === "127.0.0.1") {
       return true;
     }

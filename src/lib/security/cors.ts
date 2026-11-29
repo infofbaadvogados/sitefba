@@ -33,7 +33,7 @@ export function getAllowedOrigins(): Set<string> {
     if (normalized) origins.add(normalized);
   }
 
-  if (process.env.NODE_ENV !== "production") {
+  if (process.env.NODE_ENV !== "production" || process.env.VERCEL !== "1") {
     origins.add("http://localhost:3000");
     origins.add("http://127.0.0.1:3000");
   }

@@ -10,11 +10,12 @@ export interface BotCheckOutcome {
 const BOTID_TIMEOUT_MS = 3000;
 
 export async function verifyVercelBotId(): Promise<BotCheckOutcome> {
+  const botIdEnabled = process.env.NEXT_PUBLIC_VERCEL_BOTID_ENABLED === "true";
   const runningOnVercel = Boolean(
     process.env.VERCEL === "1" || process.env.VERCEL_OIDC_TOKEN,
   );
 
-  if (!runningOnVercel && process.env.NODE_ENV === "production") {
+  if (!botIdEnabled || !runningOnVercel) {
     return {
       isBot: false,
       isHuman: true,
